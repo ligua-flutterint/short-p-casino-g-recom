@@ -1,4 +1,4 @@
-# Bally's Game Recommender - Take-Home
+# Bally's Game Recommender
 
 A locally runnable "Because you played X, you might like..." service:
 fictional catalogue generation, offline LLM enrichment of thin metadata,

@@ -1,0 +1,2145 @@
+[
+  {
+    "id": "game_0001",
+    "title": "Mystic Forest Adventure",
+    "provider": "Silverleaf Studios",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Embark on an enchanting journey through the Mystic Forest, where magical creatures and hidden treasures await. With stunning visuals and immersive soundscapes, this slot promises a captivating experience with every spin.",
+    "theme": "Fantasy",
+    "tags": [
+      "adventure",
+      "nature",
+      "fantasy",
+      "slots"
+    ],
+    "volatility": "medium",
+    "rtp": 96.5,
+    "minBet": 0.2,
+    "maxBet": 100,
+    "features": [
+      "Wilds",
+      "Free Spins",
+      "Bonus Rounds"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0002",
+    "title": "Neon City Roulette",
+    "provider": "Redline Gaming",
+    "category": "live_dealer",
+    "releaseYear": 2023,
+    "description": "Step into the electrifying world of Neon City with live dealer roulette. Experience the thrill of the spinning wheel with real dealers, vibrant neon lights, and an interactive gaming atmosphere.",
+    "theme": "Urban",
+    "tags": [
+      "live dealer",
+      "roulette",
+      "neon",
+      "urban"
+    ],
+    "volatility": "low",
+    "rtp": 97.3,
+    "minBet": 1,
+    "maxBet": 500,
+    "features": [
+      "Live Chat",
+      "Multiple Camera Angles"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet",
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0003",
+    "title": "Dragon's Lair Jackpot",
+    "provider": "Nightjar Interactive",
+    "category": "jackpot",
+    "releaseYear": 2023,
+    "description": "Unleash the power of the Dragon in this exhilarating jackpot game. Spin the reels to unlock massive wins and chase the grand prize hidden in the depths of the lair!",
+    "theme": "Adventure",
+    "tags": [
+      "jackpot",
+      "fantasy",
+      "dragons",
+      "adventure"
+    ],
+    "volatility": "very_high",
+    "rtp": 94.8,
+    "minBet": 0.5,
+    "maxBet": 200,
+    "features": [
+      "Progressive Jackpot",
+      "Bonus Game"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino",
+      "Bally Casino"
+    ]
+  },
+  {
+    "id": "game_0004",
+    "title": "Pirates' Treasure Hunt",
+    "provider": "Copper & Stone",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Set sail on a quest for gold with Pirates' Treasure Hunt! This instant win game will have you searching for hidden treasures while enjoying exciting graphics and rewarding features.",
+    "theme": "Pirate",
+    "tags": [
+      "instant win",
+      "pirates",
+      "treasure",
+      "adventure"
+    ],
+    "volatility": "medium",
+    "rtp": 92,
+    "minBet": 0.1,
+    "maxBet": 50,
+    "features": [
+      "Treasure Map",
+      "Instant Prizes"
+    ],
+    "brandAvailability": [
+      "Vera&John",
+      "Bally Sports Bet"
+    ]
+  },
+  {
+    "id": "game_0005",
+    "title": "Royal Flush Poker",
+    "provider": "Vantage Play",
+    "category": "video_poker",
+    "releaseYear": 2023,
+    "description": "Experience the classic thrill of poker with Royal Flush Poker, where strategy meets luck! Play against the house and aim for that elusive royal flush with every hand.",
+    "theme": "Casino",
+    "tags": [
+      "video poker",
+      "cards",
+      "strategy",
+      "casino"
+    ],
+    "volatility": "medium",
+    "rtp": 95.7,
+    "minBet": 1,
+    "maxBet": 100,
+    "features": [
+      "Double Up",
+      "Wild Cards"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0006",
+    "title": "Celestial Duel",
+    "provider": "Hollow Moon Games",
+    "category": "table",
+    "releaseYear": 2023,
+    "description": "Engage in an epic battle of chance with Celestial Duel, a captivating table game that combines elements of strategy and luck. Will you conquer the stars and claim victory?",
+    "theme": "Sci-Fi",
+    "tags": [
+      "table",
+      "sci-fi",
+      "strategy",
+      "duel"
+    ],
+    "volatility": "high",
+    "rtp": 98.2,
+    "minBet": 2,
+    "maxBet": 300,
+    "features": [
+      "Multiplayer Mode",
+      "Progressive Betting"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet",
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0007",
+    "title": "Ancient Riches Slots",
+    "provider": "Crown & Anchor Studios",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Travel back in time to discover the Ancient Riches in this exquisite slot game filled with symbols of wealth and prosperity. Spin the reels and unlock the secrets of the ancients!",
+    "theme": "Ancient Civilization",
+    "tags": [
+      "slots",
+      "ancient",
+      "riches",
+      "exploration"
+    ],
+    "volatility": "medium",
+    "rtp": 96,
+    "minBet": 0.25,
+    "maxBet": 150,
+    "features": [
+      "Expanding Wilds",
+      "Gamble Feature"
+    ],
+    "brandAvailability": [
+      "Vera&John",
+      "Bally Casino"
+    ]
+  },
+  {
+    "id": "game_0008",
+    "title": "Fabulous Farm Fiesta",
+    "provider": "Bright Coin Labs",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Join the fun at the Fabulous Farm for a lively instant win experience! This colorful game is packed with engaging graphics and delightful surprises just waiting for you to discover.",
+    "theme": "Farming",
+    "tags": [
+      "instant win",
+      "farming",
+      "colorful",
+      "fun"
+    ],
+    "volatility": "low",
+    "rtp": 91.5,
+    "minBet": 0.05,
+    "maxBet": 20,
+    "features": [
+      "Lucky Streak",
+      "Bonus Rounds"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino",
+      "Bally Sports Bet"
+    ]
+  },
+  {
+    "id": "game_0009",
+    "title": "Spooky Slots",
+    "provider": "Nightjar Interactive",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Get ready for a frightfully fun time with Spooky Slots! This Halloween-themed slot game offers thrilling features and spooky surprises. Will you unlock the haunted treasure?",
+    "theme": "Halloween",
+    "tags": [
+      "slots",
+      "halloween",
+      "spooky",
+      "fun"
+    ],
+    "volatility": "high",
+    "rtp": 95.3,
+    "minBet": 0.3,
+    "maxBet": 120,
+    "features": [
+      "Haunted Wilds",
+      "Free spins",
+      "Mystery Prizes"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0010",
+    "title": "High Seas Blackjack",
+    "provider": "Crown & Anchor Studios",
+    "category": "table",
+    "releaseYear": 2023,
+    "description": "Set sail for a thrilling game of blackjack on the high seas! High Seas Blackjack combines the classic game with nautical twists for an unforgettable gaming experience.",
+    "theme": "Nautical",
+    "tags": [
+      "table",
+      "blackjack",
+      "adventure",
+      "casino"
+    ],
+    "volatility": "medium",
+    "rtp": 98,
+    "minBet": 1,
+    "maxBet": 500,
+    "features": [
+      "Insurance Options",
+      "Surrender Options"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet",
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0011",
+    "title": "Dragon's Fortune",
+    "provider": "Silverleaf Studios",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Unleash the power of the dragon in this vibrant slot game filled with magical treasures and thrilling bonus rounds! Spin the reels to uncover enchanted symbols that lead you to untold riches.",
+    "theme": "Fantasy",
+    "tags": [
+      "slots",
+      "fantasy",
+      "dragons",
+      "bonus rounds",
+      "adventure"
+    ],
+    "volatility": "medium",
+    "rtp": 95.5,
+    "minBet": 0.2,
+    "maxBet": 100,
+    "features": [
+      "Free Spins",
+      "Wild Symbols",
+      "Multiplier Boosts"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0012",
+    "title": "Crown's Challenge",
+    "provider": "Crown & Anchor Studios",
+    "category": "table",
+    "releaseYear": 2023,
+    "description": "Step into the royal arena with Crown's Challenge, a classic table game that combines strategy and luck in a quest for the crown! Engage with opponents and place your bets wisely to claim victory.",
+    "theme": "Royalty",
+    "tags": [
+      "table games",
+      "strategy",
+      "royalty",
+      "betting",
+      "competition"
+    ],
+    "volatility": "high",
+    "rtp": 97.2,
+    "minBet": 5,
+    "maxBet": 500,
+    "features": [
+      "Side Bets",
+      "Progressive Jackpot"
+    ],
+    "brandAvailability": [
+      "Vera&John",
+      "Bally Sports Bet"
+    ]
+  },
+  {
+    "id": "game_0013",
+    "title": "Mystic Ruins",
+    "provider": "Hollow Moon Games",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Discover hidden treasures in the ancient ruins with Mystic Ruins, an instant win game that promises quick thrills and rewards. Reveal symbols that lead to instant cash prizes as you journey through this enigmatic world.",
+    "theme": "Archaeology",
+    "tags": [
+      "instant win",
+      "treasure",
+      "quick play",
+      "adventure",
+      "mystery"
+    ],
+    "volatility": "low",
+    "rtp": 94,
+    "minBet": 1,
+    "maxBet": 25,
+    "features": [
+      "Bonus Picks",
+      "Instant Cash Awards"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino",
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0014",
+    "title": "Race to Riches",
+    "provider": "Redline Gaming",
+    "category": "video_poker",
+    "releaseYear": 2023,
+    "description": "Hit the jackpot in Race to Riches, an exciting video poker game where strategy and skill meet fast-paced excitement. Join the race and increase your winnings with every winning hand!",
+    "theme": "Racing",
+    "tags": [
+      "video poker",
+      "racing",
+      "skill",
+      "strategy",
+      "jackpot"
+    ],
+    "volatility": "very_high",
+    "rtp": 96.8,
+    "minBet": 0.5,
+    "maxBet": 50,
+    "features": [
+      "Bonus Rounds",
+      "Double or Nothing"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Bally Sports Bet"
+    ]
+  },
+  {
+    "id": "game_0015",
+    "title": "Fortune's Wheel",
+    "provider": "Bright Coin Labs",
+    "category": "jackpot",
+    "releaseYear": 2023,
+    "description": "Spin the mystical wheel in Fortune's Wheel for a chance to win massive jackpots! With an exhilarating design and captivating sound effects, this game brings excitement and anticipation with every spin.",
+    "theme": "Chance",
+    "tags": [
+      "jackpot",
+      "wheel of fortune",
+      "big wins",
+      "excitement",
+      "chance"
+    ],
+    "volatility": "medium",
+    "rtp": 93.5,
+    "minBet": 1,
+    "maxBet": 1000,
+    "features": [
+      "Jackpot Prizes",
+      "Spin Bonus",
+      "Lucky Wheel"
+    ],
+    "brandAvailability": [
+      "Vera&John",
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0016",
+    "title": "Mystic Oak Slots",
+    "provider": "Silverleaf Studios",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Explore the enchanted forest for hidden treasures.",
+    "theme": "Fantasy",
+    "tags": [
+      "Free Spins",
+      "Bonus Rounds",
+      "Adventure"
+    ],
+    "volatility": "medium",
+    "rtp": 95.5,
+    "minBet": 0.1,
+    "maxBet": 100,
+    "features": [
+      "Expanding Wilds",
+      "Scatter Pays"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0017",
+    "title": "High Stakes Poker",
+    "provider": "Redline Gaming",
+    "category": "video_poker",
+    "releaseYear": 2023,
+    "description": "Test your skill in this adrenaline-fueled poker showdown.",
+    "theme": "Casino",
+    "tags": [
+      "Betting",
+      "Strategy"
+    ],
+    "volatility": "high",
+    "rtp": 97,
+    "minBet": 1,
+    "maxBet": 500,
+    "features": [
+      "Double or Nothing",
+      "Royal Flush Bonus"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ]
+  },
+  {
+    "id": "game_0018",
+    "title": "Treasure Cove Jackpot",
+    "provider": "Hollow Moon Games",
+    "category": "jackpot",
+    "releaseYear": 2022,
+    "description": "Dive deep to find the riches of the ocean.",
+    "theme": "Underwater Adventure",
+    "tags": [
+      "Jackpot",
+      "Adventure"
+    ],
+    "volatility": "very_high",
+    "rtp": 94.2,
+    "minBet": 0.25,
+    "maxBet": 50,
+    "features": [
+      "Progressive Jackpot",
+      "Respins"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0019",
+    "title": "Roulette Royale",
+    "provider": "Copper & Stone",
+    "category": "table",
+    "releaseYear": 2023,
+    "description": "The classic casino game with luxurious upgrades.",
+    "theme": "Classic",
+    "tags": [
+      "Roulette",
+      "Casino",
+      "VIP"
+    ],
+    "volatility": "medium",
+    "rtp": 97.3,
+    "minBet": 5,
+    "maxBet": 1000,
+    "features": [
+      "Multiple Camera Angles"
+    ],
+    "brandAvailability": [
+      "Bally Casino"
+    ]
+  },
+  {
+    "id": "game_0020",
+    "title": "Lucky Leprechaun's Loot",
+    "provider": "Vantage Play",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Find the pot of gold at the end of the rainbow!",
+    "theme": "St. Patrick's Day",
+    "tags": [
+      "Instant Win",
+      "Luck"
+    ],
+    "rtp": 92.5,
+    "minBet": 0.05,
+    "maxBet": 20,
+    "features": [],
+    "brandAvailability": [
+      "Monopoly Casino",
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0021",
+    "title": "Desert Mirage Slots",
+    "provider": "Bright Coin Labs",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Uncover the secrets of the desert in this thrilling slot.",
+    "theme": "Adventure",
+    "tags": [
+      "Jackpots",
+      "Wilds"
+    ],
+    "volatility": "high",
+    "rtp": 96.8,
+    "minBet": 0.2,
+    "maxBet": 80,
+    "features": [
+      "Free Spins Bonus"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ]
+  },
+  {
+    "id": "game_0022",
+    "title": "Dragon's Breath Baccarat",
+    "provider": "Crown & Anchor Studios",
+    "category": "live_dealer",
+    "releaseYear": 2023,
+    "description": "Experience the excitement of Baccarat with a fiery twist.",
+    "theme": "Fantasy",
+    "tags": [
+      "Baccarat",
+      "Live Dealer"
+    ],
+    "volatility": "medium",
+    "rtp": 98,
+    "minBet": 10,
+    "maxBet": 500,
+    "features": [
+      "Real-Time Interaction"
+    ],
+    "brandAvailability": [
+      "Bally Casino"
+    ]
+  },
+  {
+    "id": "game_0023",
+    "title": "Fortune Genie",
+    "provider": "Nightjar Interactive",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Rub the lamp and unleash magical wins.",
+    "theme": "Arabian Nights",
+    "tags": [
+      "Free Spins",
+      "Jackpots"
+    ],
+    "volatility": "medium",
+    "rtp": 95,
+    "minBet": 0.15,
+    "maxBet": 150,
+    "features": [
+      "Wild Symbols",
+      "Bonus Wheel"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0024",
+    "title": "Crown of Cards",
+    "provider": "Hollow Moon Games",
+    "category": "table",
+    "releaseYear": 2023,
+    "description": "Master the art of card strategy in this captivating game.",
+    "theme": "Medieval",
+    "tags": [
+      "Strategy",
+      "Cards"
+    ],
+    "volatility": "high",
+    "rtp": 96.5,
+    "minBet": 2,
+    "maxBet": 200,
+    "features": [
+      "Unique Card Deck"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet",
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0025",
+    "title": "Enchanted Forest Bingo",
+    "provider": "Redline Gaming",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Join the woodland creatures in a fun game of Bingo.",
+    "theme": "Fantasy",
+    "tags": [
+      "Bingo",
+      "Instant Win",
+      "Fun"
+    ],
+    "rtp": 89,
+    "minBet": 0.1,
+    "maxBet": 15,
+    "features": [],
+    "brandAvailability": [
+      "Bally Casino"
+    ]
+  },
+  {
+    "id": "game_0026",
+    "title": "Mystical Forest Quest",
+    "provider": "Silverleaf Studios",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Venture into a magical forest where enchanting creatures await.",
+    "theme": "Fantasy",
+    "tags": [
+      "Free Spins",
+      "wilds",
+      "adventure"
+    ],
+    "volatility": "medium",
+    "rtp": 95.5,
+    "minBet": 0.1,
+    "maxBet": 100,
+    "features": [
+      "Wild Symbols",
+      "Free Spins Bonus"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0027",
+    "title": "Neon Racer Roulette",
+    "provider": "Redline Gaming",
+    "category": "live_dealer",
+    "releaseYear": 2023,
+    "description": "Experience the thrill of racing with a twist on classic roulette.",
+    "theme": "Futuristic",
+    "tags": [
+      "Live Dealer",
+      "Roulette"
+    ],
+    "features": [
+      "Real-time Bets",
+      "Live Streaming"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0028",
+    "title": "Treasure of the Deep",
+    "provider": "Nightjar Interactive",
+    "category": "jackpot",
+    "releaseYear": 2023,
+    "description": "Dive into the ocean to discover hidden treasures and massive jackpots.",
+    "theme": "Underwater Adventure",
+    "tags": [
+      "Jackpot",
+      "treasure",
+      "ocean"
+    ],
+    "volatility": "high",
+    "rtp": 94,
+    "minBet": 0.2,
+    "maxBet": 50,
+    "features": [
+      "Progressive Jackpot"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ]
+  },
+  {
+    "id": "game_0029",
+    "title": "Jungle Wilds",
+    "provider": "Copper & Stone",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Explore the jungle and unlock hidden wilds for exciting wins.",
+    "theme": "Adventure",
+    "tags": [
+      "wilds",
+      "jungle",
+      "exploration"
+    ],
+    "volatility": "low",
+    "rtp": 96.2,
+    "minBet": 0.05,
+    "maxBet": 25,
+    "features": [
+      "Sticky Wilds"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino",
+      "Bally Casino"
+    ]
+  },
+  {
+    "id": "game_0030",
+    "title": "Fortune's Bounty",
+    "provider": "Vantage Play",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Scratch and reveal fortune in this exciting instant win game.",
+    "theme": "Treasure Hunt",
+    "tags": [
+      "Instant Win",
+      "Scratch Card"
+    ],
+    "features": [
+      "Reveal Bonus"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0031",
+    "title": "Epic Poker Showdown",
+    "provider": "Hollow Moon Games",
+    "category": "video_poker",
+    "releaseYear": 2023,
+    "description": "Test your skills against others in this competitive video poker game.",
+    "theme": "Casino",
+    "tags": [
+      "Poker",
+      "Competitive"
+    ],
+    "volatility": "medium",
+    "rtp": 97,
+    "minBet": 1,
+    "maxBet": 100,
+    "features": [
+      "Multihand Option"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet",
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0032",
+    "title": "Astro Slots",
+    "provider": "Crown & Anchor Studios",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Spin your way through the galaxy in this cosmic themed slot.",
+    "theme": "Space",
+    "tags": [
+      "space",
+      "galaxy",
+      "slots"
+    ],
+    "volatility": "high",
+    "rtp": 93.5,
+    "minBet": 0.15,
+    "maxBet": 75,
+    "features": [
+      "Bonus Rounds"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0033",
+    "title": "Royal Blackjack",
+    "provider": "Bright Coin Labs",
+    "category": "table",
+    "releaseYear": 2023,
+    "description": "Enjoy a classic blackjack experience with a royal twist.",
+    "theme": "Classic",
+    "tags": [
+      "Blackjack",
+      "Table Game"
+    ],
+    "features": [
+      "Side Bets",
+      "Double Down"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0034",
+    "title": "Winter Wonderland Spins",
+    "provider": "Silverleaf Studios",
+    "category": "jackpot",
+    "releaseYear": 2023,
+    "description": "Celebrate the season with festive jackpots and cozy wins.",
+    "theme": "Holiday",
+    "tags": [
+      "Jackpot",
+      "Holiday",
+      "winter"
+    ],
+    "volatility": "very_high",
+    "rtp": 92,
+    "minBet": 0.25,
+    "maxBet": 60,
+    "features": [
+      "Festive Bonuses"
+    ],
+    "brandAvailability": [
+      "Bally Casino"
+    ]
+  },
+  {
+    "id": "game_0035",
+    "title": "Desert Fortune",
+    "provider": "Copper & Stone",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Uncover instant riches in the vast desert landscape.",
+    "theme": "Desert",
+    "tags": [
+      "Instant Win",
+      "Desert",
+      "Gold"
+    ],
+    "features": [
+      "Quick Wins"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ]
+  },
+  {
+    "id": "game_0036",
+    "title": "Mystic Valley",
+    "provider": "Silverleaf Studios",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Explore the enchanted forest with hidden treasures.",
+    "theme": "Fantasy",
+    "tags": [
+      "free spins",
+      "wilds",
+      "multiplier"
+    ],
+    "volatility": "medium",
+    "rtp": 95.5,
+    "minBet": 0.1,
+    "maxBet": 100,
+    "features": [
+      "Free Spins Bonus",
+      "Wild Symbols"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0037",
+    "title": "Neon Rush",
+    "provider": "Redline Gaming",
+    "category": "jackpot",
+    "releaseYear": 2022,
+    "description": "Chase glowing prizes in a vibrant neon world.",
+    "theme": "Retro",
+    "tags": [
+      "jackpot",
+      "neon",
+      "high stakes"
+    ],
+    "volatility": "high",
+    "rtp": 94.8,
+    "minBet": 1,
+    "maxBet": 50,
+    "features": [
+      "Jackpot Wheel",
+      "Bonus Rounds"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0038",
+    "title": "Pirate's Duel",
+    "provider": "Nightjar Interactive",
+    "category": "table",
+    "releaseYear": 2023,
+    "description": "Outsmart your opponent in this high-seas card showdown.",
+    "theme": "Adventure",
+    "tags": [
+      "card game",
+      "strategic",
+      "pirates"
+    ],
+    "volatility": "medium",
+    "rtp": 96.2,
+    "minBet": 5,
+    "maxBet": 250,
+    "features": [
+      "Duel Mode",
+      "Treasure Pot"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ]
+  },
+  {
+    "id": "game_0039",
+    "title": "Cosmic Spin",
+    "provider": "Copper & Stone",
+    "category": "instant_win",
+    "releaseYear": 2021,
+    "description": "Instant prizes await in this intergalactic adventure.",
+    "theme": "Space",
+    "tags": [
+      "instant win",
+      "space",
+      "easy play"
+    ],
+    "volatility": "low",
+    "rtp": 92,
+    "minBet": 0.05,
+    "maxBet": 25,
+    "features": [
+      "Quick Win",
+      "Astro Bonus"
+    ],
+    "brandAvailability": [
+      "Bally Casino"
+    ]
+  },
+  {
+    "id": "game_0040",
+    "title": "Kingdom of Cards",
+    "provider": "Vantage Play",
+    "category": "live_dealer",
+    "releaseYear": 2023,
+    "description": "Join live dealers in a royal card game experience.",
+    "theme": "Royalty",
+    "tags": [
+      "live dealer",
+      "interactive",
+      "cards"
+    ],
+    "features": [
+      "Live Streaming",
+      "Chat Feature"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino",
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0041",
+    "title": "Treasure Tides",
+    "provider": "Hollow Moon Games",
+    "category": "video_poker",
+    "releaseYear": 2022,
+    "description": "Test your skills in this ocean-themed video poker game.",
+    "theme": "Ocean",
+    "tags": [
+      "poker",
+      "treasure",
+      "high scores"
+    ],
+    "volatility": "medium",
+    "rtp": 96.5,
+    "minBet": 0.5,
+    "maxBet": 100,
+    "features": [
+      "High Hand Bonus"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet",
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0042",
+    "title": "Fortune's Forge",
+    "provider": "Crown & Anchor Studios",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Unleash the power of the forge and win big.",
+    "theme": "Medieval",
+    "tags": [
+      "free spins",
+      "forge",
+      "mythical"
+    ],
+    "volatility": "high",
+    "rtp": 93.7,
+    "minBet": 0.2,
+    "maxBet": 200,
+    "features": [
+      "Free Spins",
+      "Bonus Games"
+    ],
+    "brandAvailability": [
+      "Bally Casino"
+    ]
+  },
+  {
+    "id": "game_0043",
+    "title": "Emerald Enigma",
+    "provider": "Bright Coin Labs",
+    "category": "jackpot",
+    "releaseYear": 2023,
+    "description": "Solve puzzles for a chance to win the emerald jackpot.",
+    "theme": "Mystery",
+    "tags": [
+      "jackpot",
+      "mystery",
+      "puzzles"
+    ],
+    "volatility": "very_high",
+    "rtp": 91,
+    "minBet": 0.5,
+    "maxBet": 150,
+    "features": [
+      "Progressive Jackpot",
+      "Mystery Bonus"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0044",
+    "title": "Spin & Win Safari",
+    "provider": "Silverleaf Studios",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Enter the savannah for wild instant prizes.",
+    "theme": "Safari",
+    "tags": [
+      "instant win",
+      "safari",
+      "wildlife"
+    ],
+    "volatility": "low",
+    "rtp": 90.3,
+    "minBet": 0.1,
+    "maxBet": 20,
+    "features": [
+      "Instant Prizes"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ]
+  },
+  {
+    "id": "game_0045",
+    "title": "Dragon's Bounty",
+    "provider": "Copper & Stone",
+    "category": "video_poker",
+    "releaseYear": 2022,
+    "description": "Venture into a world of dragons and poker.",
+    "theme": "Fantasy",
+    "tags": [
+      "video poker",
+      "dragons",
+      "adventure"
+    ],
+    "volatility": "medium",
+    "rtp": 97,
+    "minBet": 1,
+    "maxBet": 100,
+    "features": [
+      "Bonus Payouts"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0046",
+    "title": "Mystic Forest Quest",
+    "provider": "Silverleaf Studios",
+    "category": "slot",
+    "releaseYear": 2022,
+    "description": "Embark on a magical journey through an enchanted forest filled with hidden treasures.",
+    "theme": "Fantasy",
+    "tags": [
+      "free spins",
+      "wilds",
+      "bonus rounds"
+    ],
+    "volatility": "medium",
+    "rtp": 95.2,
+    "minBet": 0.2,
+    "maxBet": 100,
+    "features": [
+      "Free Spins Bonus",
+      "Multipliers"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0047",
+    "title": "Fortune's Roulette",
+    "provider": "Redline Gaming",
+    "category": "table",
+    "releaseYear": 2023,
+    "description": "Experience classic roulette with a twist and the chance to win multipliers.",
+    "theme": "Casino",
+    "tags": [
+      "multipliers",
+      "classic",
+      "high stakes"
+    ],
+    "volatility": "high",
+    "rtp": 94.6,
+    "minBet": 1,
+    "maxBet": 500,
+    "features": [
+      "Multiplier Bets"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ]
+  },
+  {
+    "id": "game_0048",
+    "title": "Treasure Island Adventure",
+    "provider": "Nightjar Interactive",
+    "category": "jackpot",
+    "releaseYear": 2021,
+    "description": "Join pirates on a quest for hidden treasures with a massive progressive jackpot.",
+    "theme": "Adventure",
+    "tags": [
+      "progressive",
+      "pirates",
+      "treasure"
+    ],
+    "volatility": "very_high",
+    "rtp": 92.5,
+    "minBet": 0.5,
+    "maxBet": 200,
+    "features": [
+      "Progressive Jackpot"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino",
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0049",
+    "title": "Gem Collector's Paradise",
+    "provider": "Copper & Stone",
+    "category": "instant_win",
+    "releaseYear": 2022,
+    "description": "Match gems and win instant prizes in this vibrant instant win game.",
+    "theme": "Gems",
+    "tags": [
+      "instant win",
+      "gems",
+      "fun"
+    ],
+    "volatility": "low",
+    "rtp": 96.8,
+    "minBet": 0.1,
+    "maxBet": 50,
+    "features": [],
+    "brandAvailability": [
+      "Bally Casino"
+    ]
+  },
+  {
+    "id": "game_0050",
+    "title": "Royal Baccarat Showdown",
+    "provider": "Vantage Play",
+    "category": "live_dealer",
+    "releaseYear": 2023,
+    "description": "Engage in a thrilling live dealer baccarat experience.",
+    "theme": "Casino",
+    "tags": [
+      "live dealer",
+      "baccarat",
+      "VIP"
+    ],
+    "volatility": "medium",
+    "rtp": 98.7,
+    "minBet": 5,
+    "maxBet": 1000,
+    "features": [
+      "Live Dealer Interactions"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ]
+  },
+  {
+    "id": "game_0051",
+    "title": "Ancient Egypt Slots",
+    "provider": "Hollow Moon Games",
+    "category": "slot",
+    "releaseYear": 2021,
+    "description": "Uncover the riches of Ancient Egypt in this captivating slot game.",
+    "theme": "Ancient Egypt",
+    "tags": [
+      "free spins",
+      "wilds",
+      "scatters"
+    ],
+    "volatility": "medium",
+    "rtp": 93,
+    "minBet": 0.25,
+    "maxBet": 75,
+    "features": [
+      "Free Spins",
+      "Wild Symbols"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0052",
+    "title": "Keno Delight",
+    "provider": "Crown & Anchor Studios",
+    "category": "video_poker",
+    "releaseYear": 2022,
+    "description": "Enjoy a classic Keno game with a variety of betting options.",
+    "theme": "Lottery",
+    "tags": [
+      "keno",
+      "lottery",
+      "easy play"
+    ],
+    "volatility": "low",
+    "rtp": 97.4,
+    "minBet": 0.1,
+    "maxBet": 100,
+    "features": [],
+    "brandAvailability": [
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0053",
+    "title": "Underwater Treasure Hunt",
+    "provider": "Bright Coin Labs",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Dive deep for underwater treasures in this engaging instant win game.",
+    "theme": "Ocean",
+    "tags": [
+      "instant win",
+      "ocean",
+      "treasure hunt"
+    ],
+    "volatility": "medium",
+    "rtp": 95.5,
+    "minBet": 0.05,
+    "maxBet": 20,
+    "features": [
+      "Instant Prizes"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0054",
+    "title": "Zombie Apocalypse Poker",
+    "provider": "Silverleaf Studios",
+    "category": "video_poker",
+    "releaseYear": 2022,
+    "description": "Survive the zombie apocalypse while playing thrilling poker hands.",
+    "theme": "Horror",
+    "tags": [
+      "zombies",
+      "poker",
+      "survival"
+    ],
+    "volatility": "high",
+    "rtp": 94.9,
+    "minBet": 1,
+    "maxBet": 100,
+    "features": [
+      "Bonus Rounds"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet",
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0055",
+    "title": "Festival of Fortune",
+    "provider": "Copper & Stone",
+    "category": "jackpot",
+    "releaseYear": 2023,
+    "description": "Celebrate life with vibrant visuals and a chance at a giant jackpot!",
+    "theme": "Carnival",
+    "tags": [
+      "jackpot",
+      "carnival",
+      "celebration"
+    ],
+    "volatility": "very_high",
+    "rtp": 91.8,
+    "minBet": 0.5,
+    "maxBet": 500,
+    "features": [
+      "Jackpot Features"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0056",
+    "title": "Mystic Horizon",
+    "provider": "Silverleaf Studios",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Explore a vibrant world filled with magical creatures and adventures.",
+    "theme": "Fantasy",
+    "tags": [
+      "Free Spins",
+      "magical creatures",
+      "adventure"
+    ],
+    "volatility": "medium",
+    "rtp": 95.5,
+    "minBet": 0.2,
+    "maxBet": 50,
+    "features": [
+      "Wild Symbols",
+      "Bonus Rounds",
+      "Free Spins Bonus"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0057",
+    "title": "Iron Will Roulette",
+    "provider": "Redline Gaming",
+    "category": "table",
+    "releaseYear": 2022,
+    "description": "A thrilling twist on traditional roulette with unique betting options.",
+    "theme": "Classic Casino",
+    "tags": [
+      "Roulette",
+      "classic",
+      "Casino"
+    ],
+    "volatility": "low",
+    "rtp": 97.3,
+    "minBet": 1,
+    "maxBet": 500,
+    "features": [
+      "Live Bets",
+      "Multiple Wheel Options"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ]
+  },
+  {
+    "id": "game_0058",
+    "title": "Treasure of the Deep",
+    "provider": "Nightjar Interactive",
+    "category": "jackpot",
+    "releaseYear": 2023,
+    "description": "Dive deep into the ocean to uncover hidden treasures and massive jackpots.",
+    "theme": "Underwater Adventure",
+    "tags": [
+      "Jackpot",
+      "ocean",
+      "treasure"
+    ],
+    "volatility": "high",
+    "rtp": 94.2,
+    "minBet": 0.5,
+    "maxBet": 100,
+    "features": [
+      "Progressive Jackpot",
+      "Treasure Hunt Bonus"
+    ],
+    "brandAvailability": [
+      "Vera&John",
+      "Bally Casino"
+    ]
+  },
+  {
+    "id": "game_0059",
+    "title": "Duel of Cards",
+    "provider": "Copper & Stone",
+    "category": "live_dealer",
+    "releaseYear": 2023,
+    "description": "Face off against a live dealer in this exciting card showdown.",
+    "theme": "Battle",
+    "tags": [
+      "Live Dealer",
+      "cards",
+      "battle"
+    ],
+    "volatility": "very_high",
+    "features": [
+      "Real-Time Play",
+      "Side Bets"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0060",
+    "title": "Flaming Coin Frenzy",
+    "provider": "Bright Coin Labs",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "A fast-paced instant win game where every spin could ignite big rewards.",
+    "theme": "Fire & Coins",
+    "tags": [
+      "Instant Win",
+      "fast-paced",
+      "fire"
+    ],
+    "volatility": "medium",
+    "rtp": 92,
+    "minBet": 0.1,
+    "maxBet": 20,
+    "features": [
+      "Instant Payouts",
+      "Spin to Win"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0061",
+    "title": "Starlit Safari",
+    "provider": "Copper & Stone",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Venture into the wild under the stars.",
+    "theme": "Safari",
+    "tags": [
+      "wildlife",
+      "adventure"
+    ],
+    "volatility": "medium",
+    "features": [
+      "wild symbols"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0062",
+    "title": "Crystal Caverns",
+    "provider": "Hollow Moon Games",
+    "category": "instant_win",
+    "releaseYear": 2022,
+    "description": "Uncover treasures hidden in the depths.",
+    "theme": "Cave",
+    "tags": [
+      "gems",
+      "treasure"
+    ],
+    "features": [
+      "instant win"
+    ],
+    "brandAvailability": [
+      "Bally Casino"
+    ]
+  },
+  {
+    "id": "game_0063",
+    "title": "Knight's Fortune",
+    "provider": "Crown & Anchor Studios",
+    "category": "table",
+    "releaseYear": 2023,
+    "theme": "Medieval",
+    "tags": [
+      "knights"
+    ],
+    "volatility": "high",
+    "features": [
+      "multiplier bets"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0064",
+    "title": "Dragon's Allure",
+    "provider": "Nightjar Interactive",
+    "category": "jackpot",
+    "releaseYear": 2021,
+    "description": "Chase the legendary dragon's treasure.",
+    "theme": "Fantasy",
+    "tags": [
+      "dragons"
+    ],
+    "volatility": "very_high",
+    "rtp": 92,
+    "minBet": 1,
+    "maxBet": 100,
+    "features": [
+      "progressive jackpot"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ]
+  },
+  {
+    "id": "game_0065",
+    "title": "Lucky Loot",
+    "provider": "Silverleaf Studios",
+    "category": "video_poker",
+    "releaseYear": 2020,
+    "theme": "Luck",
+    "tags": [
+      "cards"
+    ],
+    "volatility": "low",
+    "features": [
+      "double or nothing"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0066",
+    "title": "Treasure Tides",
+    "provider": "Bright Coin Labs",
+    "category": "slot",
+    "releaseYear": 2022,
+    "description": "Dive deep for sunken riches.",
+    "theme": "Ocean",
+    "tags": [
+      "pirates",
+      "underwater"
+    ],
+    "volatility": "medium",
+    "features": [
+      "bonus games"
+    ],
+    "brandAvailability": [
+      "Bally Casino"
+    ]
+  },
+  {
+    "id": "game_0067",
+    "title": "High Roller Roulette",
+    "provider": "Redline Gaming",
+    "category": "live_dealer",
+    "releaseYear": 2023,
+    "theme": "Casino",
+    "tags": [
+      "roulette"
+    ],
+    "volatility": "medium",
+    "features": [
+      "live dealer"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0068",
+    "title": "Fruit Frenzy",
+    "provider": "Vantage Play",
+    "category": "slot",
+    "releaseYear": 2021,
+    "description": "Juicy fruit adventures await.",
+    "theme": "Fruits",
+    "tags": [
+      "classic",
+      "fruits"
+    ],
+    "volatility": "low",
+    "features": [
+      "free spins"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0069",
+    "title": "Fortune Crystals",
+    "provider": "Copper & Stone",
+    "category": "jackpot",
+    "releaseYear": 2023,
+    "description": "Crack the code to giant prizes.",
+    "theme": "Nature",
+    "tags": [
+      "gems",
+      "jackpot"
+    ],
+    "volatility": "very_high",
+    "features": [
+      "progressive jackpot"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ]
+  },
+  {
+    "id": "game_0070",
+    "title": "Viking's Voyage",
+    "provider": "Hollow Moon Games",
+    "category": "instant_win",
+    "releaseYear": 2022,
+    "theme": "Vikings",
+    "tags": [
+      "adventure"
+    ],
+    "features": [
+      "instant win"
+    ],
+    "brandAvailability": [
+      "Bally Casino"
+    ]
+  },
+  {
+    "id": "game_0071",
+    "title": "Treasure Tides",
+    "provider": "Silverleaf Studios",
+    "category": "slot",
+    "releaseYear": 2022,
+    "description": "Dive deep into oceanic riches.",
+    "theme": "Underwater",
+    "tags": [
+      "adventure"
+    ],
+    "volatility": "medium",
+    "minBet": 0.1,
+    "maxBet": 50,
+    "features": [
+      "free spins",
+      "wild symbols"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0072",
+    "title": "Mystic Mages",
+    "provider": "Redline Gaming",
+    "category": "video_poker",
+    "releaseYear": 2021,
+    "description": "Cast your cards and conjure wins.",
+    "theme": "Fantasy",
+    "tags": [
+      "cards",
+      "magic"
+    ],
+    "volatility": "low",
+    "minBet": 1,
+    "maxBet": 100,
+    "features": [
+      "bonus rounds"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0073",
+    "title": "High Roller Rumble",
+    "provider": "Nightjar Interactive",
+    "category": "table",
+    "releaseYear": 2023,
+    "description": "Place your bets in a high-stakes showdown.",
+    "theme": "Casino",
+    "tags": [
+      "poker",
+      "strategy"
+    ],
+    "volatility": "very_high",
+    "features": [
+      "multiplayer"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ]
+  },
+  {
+    "id": "game_0074",
+    "title": "Fortune's Wheel",
+    "provider": "Copper & Stone",
+    "category": "jackpot",
+    "releaseYear": 2020,
+    "description": "Spin to win massive jackpots!",
+    "theme": "Luck",
+    "tags": [
+      "spin",
+      "jackpot"
+    ],
+    "volatility": "high",
+    "features": [
+      "progressive jackpot"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0075",
+    "title": "Desert Duel",
+    "provider": "Vantage Play",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Quick wins under the scorching sun.",
+    "theme": "Desert",
+    "tags": [
+      "instant",
+      "quick"
+    ],
+    "features": [],
+    "brandAvailability": [
+      "Bally Casino"
+    ]
+  },
+  {
+    "id": "game_0076",
+    "title": "Enchanted Forest",
+    "provider": "Hollow Moon Games",
+    "category": "slot",
+    "releaseYear": 2022,
+    "description": "Explore a magical forest filled with surprises.",
+    "theme": "Nature",
+    "tags": [
+      "nature",
+      "fantasy"
+    ],
+    "volatility": "medium",
+    "minBet": 0.2,
+    "maxBet": 25,
+    "features": [
+      "wild symbols"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0077",
+    "title": "Guardian's Gambit",
+    "provider": "Crown & Anchor Studios",
+    "category": "live_dealer",
+    "releaseYear": 2021,
+    "description": "Battle against the dealer in this thrilling game.",
+    "theme": "Mythical",
+    "tags": [
+      "live",
+      "dealer"
+    ],
+    "features": [
+      "live interaction"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet",
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0078",
+    "title": "Pirate's Plunder",
+    "provider": "Bright Coin Labs",
+    "category": "jackpot",
+    "releaseYear": 2022,
+    "description": "Set sail for treasure and jackpots!",
+    "theme": "Pirates",
+    "tags": [
+      "adventure"
+    ],
+    "volatility": "high",
+    "features": [
+      "treasure hunt"
+    ],
+    "brandAvailability": [
+      "Bally Casino"
+    ]
+  },
+  {
+    "id": "game_0079",
+    "title": "Lucky Leprechaun",
+    "provider": "Silverleaf Studios",
+    "category": "instant_win",
+    "releaseYear": 2022,
+    "description": "Celebrate luck with this cheerful game.",
+    "theme": "Irish",
+    "tags": [
+      "luck"
+    ],
+    "features": [],
+    "brandAvailability": [
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0080",
+    "title": "Casino Royale Showdown",
+    "provider": "Redline Gaming",
+    "category": "table",
+    "releaseYear": 2021,
+    "description": "A classic table game with a twist.",
+    "theme": "Casino",
+    "tags": [
+      "table",
+      "strategy"
+    ],
+    "volatility": "medium",
+    "features": [
+      "high stakes"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0081",
+    "title": "Treasure Trail",
+    "provider": "Silverleaf Studios",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Chase after hidden riches.",
+    "theme": "adventure",
+    "tags": [
+      "treasure",
+      "adventure"
+    ],
+    "volatility": "medium",
+    "minBet": 0.5,
+    "maxBet": 50,
+    "features": [
+      "wilds",
+      "scatters",
+      "free spins"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0082",
+    "title": "Mystic Roulette",
+    "provider": "Redline Gaming",
+    "category": "table",
+    "releaseYear": 2022,
+    "description": "A twist on classic roulette.",
+    "theme": "mystical",
+    "tags": [
+      "roulette",
+      "mystical"
+    ],
+    "volatility": "high",
+    "features": [
+      "bonus bets"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ]
+  },
+  {
+    "id": "game_0083",
+    "title": "Dragon's Fortune",
+    "provider": "Nightjar Interactive",
+    "category": "jackpot",
+    "releaseYear": 2023,
+    "description": "Unlock the treasure guarded by dragons.",
+    "theme": "fantasy",
+    "tags": [
+      "dragons",
+      "jackpot"
+    ],
+    "volatility": "very_high",
+    "features": [
+      "progressive jackpot"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0084",
+    "title": "Spin to Win",
+    "provider": "Copper & Stone",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Quick game with instant payouts.",
+    "theme": "simple",
+    "tags": [
+      "instant",
+      "payouts"
+    ],
+    "minBet": 1,
+    "maxBet": 20,
+    "features": [],
+    "brandAvailability": [
+      "Bally Casino"
+    ]
+  },
+  {
+    "id": "game_0085",
+    "title": "Poker Masters",
+    "provider": "Vantage Play",
+    "category": "video_poker",
+    "releaseYear": 2022,
+    "description": "Challenge your skills in this poker mix.",
+    "theme": "poker",
+    "tags": [
+      "poker",
+      "strategy"
+    ],
+    "volatility": "medium",
+    "features": [
+      "multihand play"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ]
+  },
+  {
+    "id": "game_0086",
+    "title": "Gems of the Orient",
+    "provider": "Hollow Moon Games",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Discover jewels in a vibrant setting.",
+    "theme": "oriental",
+    "tags": [
+      "gems",
+      "oriental"
+    ],
+    "volatility": "low",
+    "minBet": 0.2,
+    "maxBet": 30,
+    "features": [
+      "bonus rounds"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0087",
+    "title": "Fortune's Wheel",
+    "provider": "Crown & Anchor Studios",
+    "category": "live_dealer",
+    "releaseYear": 2023,
+    "description": "Spin the wheel for live wins.",
+    "theme": "festive",
+    "tags": [
+      "wheel",
+      "live"
+    ],
+    "features": [
+      "live host"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0088",
+    "title": "Casino Quest",
+    "provider": "Bright Coin Labs",
+    "category": "table",
+    "releaseYear": 2022,
+    "description": "A strategic table game with twists.",
+    "theme": "strategy",
+    "tags": [
+      "casino",
+      "table"
+    ],
+    "volatility": "medium",
+    "features": [
+      "side bets"
+    ],
+    "brandAvailability": [
+      "Bally Casino"
+    ]
+  },
+  {
+    "id": "game_0089",
+    "title": "Wild West Showdown",
+    "provider": "Silverleaf Studios",
+    "category": "jackpot",
+    "releaseYear": 2023,
+    "description": "Win big in the old west.",
+    "theme": "western",
+    "tags": [
+      "wild west",
+      "jackpot"
+    ],
+    "volatility": "high",
+    "features": [
+      "bonus features"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet",
+      "Vera&John"
+    ]
+  },
+  {
+    "id": "game_0090",
+    "title": "Lucky Leprechaun",
+    "provider": "Copper & Stone",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Find your fortune with the leprechaun.",
+    "theme": "irish",
+    "tags": [
+      "luck",
+      "instant"
+    ],
+    "minBet": 0.1,
+    "maxBet": 10,
+    "features": [],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ]
+  },
+  {
+    "id": "game_0091",
+    "title": "Dragon's Fortune",
+    "provider": "Silverleaf Studios",
+    "category": "slot"
+  },
+  {
+    "id": "game_0092",
+    "title": "Mystic Roulette",
+    "provider": "Redline Gaming",
+    "category": "live_dealer"
+  },
+  {
+    "id": "game_0093",
+    "title": "Pharaoh's Quest",
+    "provider": "Nightjar Interactive",
+    "category": "jackpot"
+  },
+  {
+    "id": "game_0094",
+    "title": "Lucky Blackjack",
+    "provider": "Copper & Stone",
+    "category": "table"
+  },
+  {
+    "id": "game_0095",
+    "title": "Space Invaders Poker",
+    "provider": "Vantage Play",
+    "category": "video_poker"
+  },
+  {
+    "id": "game_0096",
+    "title": "Treasure Island",
+    "provider": "Hollow Moon Games",
+    "category": "instant_win"
+  },
+  {
+    "id": "game_0097",
+    "title": "Gems of the Nile",
+    "provider": "Crown & Anchor Studios",
+    "category": "slot"
+  },
+  {
+    "id": "game_0098",
+    "title": "High Stakes Baccarat",
+    "provider": "Bright Coin Labs",
+    "category": "live_dealer"
+  },
+  {
+    "id": "game_0099",
+    "title": "Pirate's Plunder",
+    "provider": "Silverleaf Studios",
+    "category": "jackpot"
+  },
+  {
+    "id": "game_0100",
+    "title": "Casino Royale Poker",
+    "provider": "Redline Gaming",
+    "category": "video_poker"
+  }
+]

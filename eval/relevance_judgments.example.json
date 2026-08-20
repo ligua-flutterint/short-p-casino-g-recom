@@ -1,0 +1,7 @@
+[
+  {
+    "_comment": "Copy this file to relevance_judgments.json and fill in with real game IDs after running gen:catalogue + gen:enrich. For each sourceGameId, look at its title/theme/description and the candidates the service returns with minScore disabled, then list the ones a player would genuinely recognize as related.",
+    "sourceGameId": "game_0001",
+    "relevantGameIds": ["game_0014", "game_0027"]
+  }
+]

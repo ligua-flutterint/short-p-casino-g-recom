@@ -1,0 +1,3758 @@
+[
+  {
+    "id": "game_0001",
+    "title": "Mystic Forest Adventure",
+    "provider": "Silverleaf Studios",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Embark on an enchanting journey through the Mystic Forest, where magical creatures and hidden treasures await. With stunning visuals and immersive soundscapes, this slot promises a captivating experience with every spin.",
+    "theme": "Fantasy",
+    "tags": [
+      "adventure",
+      "nature",
+      "fantasy",
+      "slots"
+    ],
+    "volatility": "medium",
+    "rtp": 96.5,
+    "minBet": 0.2,
+    "maxBet": 100,
+    "features": [
+      "Wilds",
+      "Free Spins",
+      "Bonus Rounds"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "Embark on an enchanting journey through the Mystic Forest, where magical creatures and hidden treasures await. With stunning visuals and immersive soundscapes, this slot promises a captivating experience with every spin.",
+    "enrichedTheme": "Fantasy",
+    "enrichedTags": [
+      "adventure",
+      "nature",
+      "fantasy",
+      "slots"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Mystic Forest Adventure. slot. Fantasy. Embark on an enchanting journey through the Mystic Forest, where magical creatures and hidden treasures await. With stunning visuals and immersive soundscapes, this slot promises a captivating experience with every spin.. adventure, nature, fantasy, slots. Wilds, Free Spins, Bonus Rounds"
+  },
+  {
+    "id": "game_0002",
+    "title": "Neon City Roulette",
+    "provider": "Redline Gaming",
+    "category": "live_dealer",
+    "releaseYear": 2023,
+    "description": "Step into the electrifying world of Neon City with live dealer roulette. Experience the thrill of the spinning wheel with real dealers, vibrant neon lights, and an interactive gaming atmosphere.",
+    "theme": "Urban",
+    "tags": [
+      "live dealer",
+      "roulette",
+      "neon",
+      "urban"
+    ],
+    "volatility": "low",
+    "rtp": 97.3,
+    "minBet": 1,
+    "maxBet": 500,
+    "features": [
+      "Live Chat",
+      "Multiple Camera Angles"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet",
+      "Vera&John"
+    ],
+    "enrichedDescription": "Step into the electrifying world of Neon City with live dealer roulette. Experience the thrill of the spinning wheel with real dealers, vibrant neon lights, and an interactive gaming atmosphere.",
+    "enrichedTheme": "Urban",
+    "enrichedTags": [
+      "live dealer",
+      "roulette",
+      "neon",
+      "urban"
+    ],
+    "enrichedVolatility": "low",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Neon City Roulette. live_dealer. Urban. Step into the electrifying world of Neon City with live dealer roulette. Experience the thrill of the spinning wheel with real dealers, vibrant neon lights, and an interactive gaming atmosphere.. live dealer, roulette, neon, urban. Live Chat, Multiple Camera Angles"
+  },
+  {
+    "id": "game_0003",
+    "title": "Dragon's Lair Jackpot",
+    "provider": "Nightjar Interactive",
+    "category": "jackpot",
+    "releaseYear": 2023,
+    "description": "Unleash the power of the Dragon in this exhilarating jackpot game. Spin the reels to unlock massive wins and chase the grand prize hidden in the depths of the lair!",
+    "theme": "Adventure",
+    "tags": [
+      "jackpot",
+      "fantasy",
+      "dragons",
+      "adventure"
+    ],
+    "volatility": "very_high",
+    "rtp": 94.8,
+    "minBet": 0.5,
+    "maxBet": 200,
+    "features": [
+      "Progressive Jackpot",
+      "Bonus Game"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino",
+      "Bally Casino"
+    ],
+    "enrichedDescription": "Unleash the power of the Dragon in this exhilarating jackpot game. Spin the reels to unlock massive wins and chase the grand prize hidden in the depths of the lair!",
+    "enrichedTheme": "Adventure",
+    "enrichedTags": [
+      "jackpot",
+      "fantasy",
+      "dragons",
+      "adventure"
+    ],
+    "enrichedVolatility": "very_high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Dragon's Lair Jackpot. jackpot. Adventure. Unleash the power of the Dragon in this exhilarating jackpot game. Spin the reels to unlock massive wins and chase the grand prize hidden in the depths of the lair!. jackpot, fantasy, dragons, adventure. Progressive Jackpot, Bonus Game"
+  },
+  {
+    "id": "game_0004",
+    "title": "Pirates' Treasure Hunt",
+    "provider": "Copper & Stone",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Set sail on a quest for gold with Pirates' Treasure Hunt! This instant win game will have you searching for hidden treasures while enjoying exciting graphics and rewarding features.",
+    "theme": "Pirate",
+    "tags": [
+      "instant win",
+      "pirates",
+      "treasure",
+      "adventure"
+    ],
+    "volatility": "medium",
+    "rtp": 92,
+    "minBet": 0.1,
+    "maxBet": 50,
+    "features": [
+      "Treasure Map",
+      "Instant Prizes"
+    ],
+    "brandAvailability": [
+      "Vera&John",
+      "Bally Sports Bet"
+    ],
+    "enrichedDescription": "Set sail on a quest for gold with Pirates' Treasure Hunt! This instant win game will have you searching for hidden treasures while enjoying exciting graphics and rewarding features.",
+    "enrichedTheme": "Pirate",
+    "enrichedTags": [
+      "instant win",
+      "pirates",
+      "treasure",
+      "adventure"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Pirates' Treasure Hunt. instant_win. Pirate. Set sail on a quest for gold with Pirates' Treasure Hunt! This instant win game will have you searching for hidden treasures while enjoying exciting graphics and rewarding features.. instant win, pirates, treasure, adventure. Treasure Map, Instant Prizes"
+  },
+  {
+    "id": "game_0005",
+    "title": "Royal Flush Poker",
+    "provider": "Vantage Play",
+    "category": "video_poker",
+    "releaseYear": 2023,
+    "description": "Experience the classic thrill of poker with Royal Flush Poker, where strategy meets luck! Play against the house and aim for that elusive royal flush with every hand.",
+    "theme": "Casino",
+    "tags": [
+      "video poker",
+      "cards",
+      "strategy",
+      "casino"
+    ],
+    "volatility": "medium",
+    "rtp": 95.7,
+    "minBet": 1,
+    "maxBet": 100,
+    "features": [
+      "Double Up",
+      "Wild Cards"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Vera&John"
+    ],
+    "enrichedDescription": "Experience the classic thrill of poker with Royal Flush Poker, where strategy meets luck! Play against the house and aim for that elusive royal flush with every hand.",
+    "enrichedTheme": "Casino",
+    "enrichedTags": [
+      "video poker",
+      "cards",
+      "strategy",
+      "casino"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Royal Flush Poker. video_poker. Casino. Experience the classic thrill of poker with Royal Flush Poker, where strategy meets luck! Play against the house and aim for that elusive royal flush with every hand.. video poker, cards, strategy, casino. Double Up, Wild Cards"
+  },
+  {
+    "id": "game_0006",
+    "title": "Celestial Duel",
+    "provider": "Hollow Moon Games",
+    "category": "table",
+    "releaseYear": 2023,
+    "description": "Engage in an epic battle of chance with Celestial Duel, a captivating table game that combines elements of strategy and luck. Will you conquer the stars and claim victory?",
+    "theme": "Sci-Fi",
+    "tags": [
+      "table",
+      "sci-fi",
+      "strategy",
+      "duel"
+    ],
+    "volatility": "high",
+    "rtp": 98.2,
+    "minBet": 2,
+    "maxBet": 300,
+    "features": [
+      "Multiplayer Mode",
+      "Progressive Betting"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet",
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "Engage in an epic battle of chance with Celestial Duel, a captivating table game that combines elements of strategy and luck. Will you conquer the stars and claim victory?",
+    "enrichedTheme": "Sci-Fi",
+    "enrichedTags": [
+      "table",
+      "sci-fi",
+      "strategy",
+      "duel"
+    ],
+    "enrichedVolatility": "high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Celestial Duel. table. Sci-Fi. Engage in an epic battle of chance with Celestial Duel, a captivating table game that combines elements of strategy and luck. Will you conquer the stars and claim victory?. table, sci-fi, strategy, duel. Multiplayer Mode, Progressive Betting"
+  },
+  {
+    "id": "game_0007",
+    "title": "Ancient Riches Slots",
+    "provider": "Crown & Anchor Studios",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Travel back in time to discover the Ancient Riches in this exquisite slot game filled with symbols of wealth and prosperity. Spin the reels and unlock the secrets of the ancients!",
+    "theme": "Ancient Civilization",
+    "tags": [
+      "slots",
+      "ancient",
+      "riches",
+      "exploration"
+    ],
+    "volatility": "medium",
+    "rtp": 96,
+    "minBet": 0.25,
+    "maxBet": 150,
+    "features": [
+      "Expanding Wilds",
+      "Gamble Feature"
+    ],
+    "brandAvailability": [
+      "Vera&John",
+      "Bally Casino"
+    ],
+    "enrichedDescription": "Travel back in time to discover the Ancient Riches in this exquisite slot game filled with symbols of wealth and prosperity. Spin the reels and unlock the secrets of the ancients!",
+    "enrichedTheme": "Ancient Civilization",
+    "enrichedTags": [
+      "slots",
+      "ancient",
+      "riches",
+      "exploration"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Ancient Riches Slots. slot. Ancient Civilization. Travel back in time to discover the Ancient Riches in this exquisite slot game filled with symbols of wealth and prosperity. Spin the reels and unlock the secrets of the ancients!. slots, ancient, riches, exploration. Expanding Wilds, Gamble Feature"
+  },
+  {
+    "id": "game_0008",
+    "title": "Fabulous Farm Fiesta",
+    "provider": "Bright Coin Labs",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Join the fun at the Fabulous Farm for a lively instant win experience! This colorful game is packed with engaging graphics and delightful surprises just waiting for you to discover.",
+    "theme": "Farming",
+    "tags": [
+      "instant win",
+      "farming",
+      "colorful",
+      "fun"
+    ],
+    "volatility": "low",
+    "rtp": 91.5,
+    "minBet": 0.05,
+    "maxBet": 20,
+    "features": [
+      "Lucky Streak",
+      "Bonus Rounds"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino",
+      "Bally Sports Bet"
+    ],
+    "enrichedDescription": "Join the fun at the Fabulous Farm for a lively instant win experience! This colorful game is packed with engaging graphics and delightful surprises just waiting for you to discover.",
+    "enrichedTheme": "Farming",
+    "enrichedTags": [
+      "instant win",
+      "farming",
+      "colorful",
+      "fun"
+    ],
+    "enrichedVolatility": "low",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Fabulous Farm Fiesta. instant_win. Farming. Join the fun at the Fabulous Farm for a lively instant win experience! This colorful game is packed with engaging graphics and delightful surprises just waiting for you to discover.. instant win, farming, colorful, fun. Lucky Streak, Bonus Rounds"
+  },
+  {
+    "id": "game_0009",
+    "title": "Spooky Slots",
+    "provider": "Nightjar Interactive",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Get ready for a frightfully fun time with Spooky Slots! This Halloween-themed slot game offers thrilling features and spooky surprises. Will you unlock the haunted treasure?",
+    "theme": "Halloween",
+    "tags": [
+      "slots",
+      "halloween",
+      "spooky",
+      "fun"
+    ],
+    "volatility": "high",
+    "rtp": 95.3,
+    "minBet": 0.3,
+    "maxBet": 120,
+    "features": [
+      "Haunted Wilds",
+      "Free spins",
+      "Mystery Prizes"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Vera&John"
+    ],
+    "enrichedDescription": "Get ready for a frightfully fun time with Spooky Slots! This Halloween-themed slot game offers thrilling features and spooky surprises. Will you unlock the haunted treasure?",
+    "enrichedTheme": "Halloween",
+    "enrichedTags": [
+      "slots",
+      "halloween",
+      "spooky",
+      "fun"
+    ],
+    "enrichedVolatility": "high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Spooky Slots. slot. Halloween. Get ready for a frightfully fun time with Spooky Slots! This Halloween-themed slot game offers thrilling features and spooky surprises. Will you unlock the haunted treasure?. slots, halloween, spooky, fun. Haunted Wilds, Free spins, Mystery Prizes"
+  },
+  {
+    "id": "game_0010",
+    "title": "High Seas Blackjack",
+    "provider": "Crown & Anchor Studios",
+    "category": "table",
+    "releaseYear": 2023,
+    "description": "Set sail for a thrilling game of blackjack on the high seas! High Seas Blackjack combines the classic game with nautical twists for an unforgettable gaming experience.",
+    "theme": "Nautical",
+    "tags": [
+      "table",
+      "blackjack",
+      "adventure",
+      "casino"
+    ],
+    "volatility": "medium",
+    "rtp": 98,
+    "minBet": 1,
+    "maxBet": 500,
+    "features": [
+      "Insurance Options",
+      "Surrender Options"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet",
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "Set sail for a thrilling game of blackjack on the high seas! High Seas Blackjack combines the classic game with nautical twists for an unforgettable gaming experience.",
+    "enrichedTheme": "Nautical",
+    "enrichedTags": [
+      "table",
+      "blackjack",
+      "adventure",
+      "casino"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "High Seas Blackjack. table. Nautical. Set sail for a thrilling game of blackjack on the high seas! High Seas Blackjack combines the classic game with nautical twists for an unforgettable gaming experience.. table, blackjack, adventure, casino. Insurance Options, Surrender Options"
+  },
+  {
+    "id": "game_0011",
+    "title": "Dragon's Fortune",
+    "provider": "Silverleaf Studios",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Unleash the power of the dragon in this vibrant slot game filled with magical treasures and thrilling bonus rounds! Spin the reels to uncover enchanted symbols that lead you to untold riches.",
+    "theme": "Fantasy",
+    "tags": [
+      "slots",
+      "fantasy",
+      "dragons",
+      "bonus rounds",
+      "adventure"
+    ],
+    "volatility": "medium",
+    "rtp": 95.5,
+    "minBet": 0.2,
+    "maxBet": 100,
+    "features": [
+      "Free Spins",
+      "Wild Symbols",
+      "Multiplier Boosts"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "Unleash the power of the dragon in this vibrant slot game filled with magical treasures and thrilling bonus rounds! Spin the reels to uncover enchanted symbols that lead you to untold riches.",
+    "enrichedTheme": "Fantasy",
+    "enrichedTags": [
+      "slots",
+      "fantasy",
+      "dragons",
+      "bonus rounds",
+      "adventure"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Dragon's Fortune. slot. Fantasy. Unleash the power of the dragon in this vibrant slot game filled with magical treasures and thrilling bonus rounds! Spin the reels to uncover enchanted symbols that lead you to untold riches.. slots, fantasy, dragons, bonus rounds, adventure. Free Spins, Wild Symbols, Multiplier Boosts"
+  },
+  {
+    "id": "game_0012",
+    "title": "Crown's Challenge",
+    "provider": "Crown & Anchor Studios",
+    "category": "table",
+    "releaseYear": 2023,
+    "description": "Step into the royal arena with Crown's Challenge, a classic table game that combines strategy and luck in a quest for the crown! Engage with opponents and place your bets wisely to claim victory.",
+    "theme": "Royalty",
+    "tags": [
+      "table games",
+      "strategy",
+      "royalty",
+      "betting",
+      "competition"
+    ],
+    "volatility": "high",
+    "rtp": 97.2,
+    "minBet": 5,
+    "maxBet": 500,
+    "features": [
+      "Side Bets",
+      "Progressive Jackpot"
+    ],
+    "brandAvailability": [
+      "Vera&John",
+      "Bally Sports Bet"
+    ],
+    "enrichedDescription": "Step into the royal arena with Crown's Challenge, a classic table game that combines strategy and luck in a quest for the crown! Engage with opponents and place your bets wisely to claim victory.",
+    "enrichedTheme": "Royalty",
+    "enrichedTags": [
+      "table games",
+      "strategy",
+      "royalty",
+      "betting",
+      "competition"
+    ],
+    "enrichedVolatility": "high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Crown's Challenge. table. Royalty. Step into the royal arena with Crown's Challenge, a classic table game that combines strategy and luck in a quest for the crown! Engage with opponents and place your bets wisely to claim victory.. table games, strategy, royalty, betting, competition. Side Bets, Progressive Jackpot"
+  },
+  {
+    "id": "game_0013",
+    "title": "Mystic Ruins",
+    "provider": "Hollow Moon Games",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Discover hidden treasures in the ancient ruins with Mystic Ruins, an instant win game that promises quick thrills and rewards. Reveal symbols that lead to instant cash prizes as you journey through this enigmatic world.",
+    "theme": "Archaeology",
+    "tags": [
+      "instant win",
+      "treasure",
+      "quick play",
+      "adventure",
+      "mystery"
+    ],
+    "volatility": "low",
+    "rtp": 94,
+    "minBet": 1,
+    "maxBet": 25,
+    "features": [
+      "Bonus Picks",
+      "Instant Cash Awards"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino",
+      "Vera&John"
+    ],
+    "enrichedDescription": "Discover hidden treasures in the ancient ruins with Mystic Ruins, an instant win game that promises quick thrills and rewards. Reveal symbols that lead to instant cash prizes as you journey through this enigmatic world.",
+    "enrichedTheme": "Archaeology",
+    "enrichedTags": [
+      "instant win",
+      "treasure",
+      "quick play",
+      "adventure",
+      "mystery"
+    ],
+    "enrichedVolatility": "low",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Mystic Ruins. instant_win. Archaeology. Discover hidden treasures in the ancient ruins with Mystic Ruins, an instant win game that promises quick thrills and rewards. Reveal symbols that lead to instant cash prizes as you journey through this enigmatic world.. instant win, treasure, quick play, adventure, mystery. Bonus Picks, Instant Cash Awards"
+  },
+  {
+    "id": "game_0014",
+    "title": "Race to Riches",
+    "provider": "Redline Gaming",
+    "category": "video_poker",
+    "releaseYear": 2023,
+    "description": "Hit the jackpot in Race to Riches, an exciting video poker game where strategy and skill meet fast-paced excitement. Join the race and increase your winnings with every winning hand!",
+    "theme": "Racing",
+    "tags": [
+      "video poker",
+      "racing",
+      "skill",
+      "strategy",
+      "jackpot"
+    ],
+    "volatility": "very_high",
+    "rtp": 96.8,
+    "minBet": 0.5,
+    "maxBet": 50,
+    "features": [
+      "Bonus Rounds",
+      "Double or Nothing"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Bally Sports Bet"
+    ],
+    "enrichedDescription": "Hit the jackpot in Race to Riches, an exciting video poker game where strategy and skill meet fast-paced excitement. Join the race and increase your winnings with every winning hand!",
+    "enrichedTheme": "Racing",
+    "enrichedTags": [
+      "video poker",
+      "racing",
+      "skill",
+      "strategy",
+      "jackpot"
+    ],
+    "enrichedVolatility": "very_high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Race to Riches. video_poker. Racing. Hit the jackpot in Race to Riches, an exciting video poker game where strategy and skill meet fast-paced excitement. Join the race and increase your winnings with every winning hand!. video poker, racing, skill, strategy, jackpot. Bonus Rounds, Double or Nothing"
+  },
+  {
+    "id": "game_0015",
+    "title": "Fortune's Wheel",
+    "provider": "Bright Coin Labs",
+    "category": "jackpot",
+    "releaseYear": 2023,
+    "description": "Spin the mystical wheel in Fortune's Wheel for a chance to win massive jackpots! With an exhilarating design and captivating sound effects, this game brings excitement and anticipation with every spin.",
+    "theme": "Chance",
+    "tags": [
+      "jackpot",
+      "wheel of fortune",
+      "big wins",
+      "excitement",
+      "chance"
+    ],
+    "volatility": "medium",
+    "rtp": 93.5,
+    "minBet": 1,
+    "maxBet": 1000,
+    "features": [
+      "Jackpot Prizes",
+      "Spin Bonus",
+      "Lucky Wheel"
+    ],
+    "brandAvailability": [
+      "Vera&John",
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "Spin the mystical wheel in Fortune's Wheel for a chance to win massive jackpots! With an exhilarating design and captivating sound effects, this game brings excitement and anticipation with every spin.",
+    "enrichedTheme": "Chance",
+    "enrichedTags": [
+      "jackpot",
+      "wheel of fortune",
+      "big wins",
+      "excitement",
+      "chance"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Fortune's Wheel. jackpot. Chance. Spin the mystical wheel in Fortune's Wheel for a chance to win massive jackpots! With an exhilarating design and captivating sound effects, this game brings excitement and anticipation with every spin.. jackpot, wheel of fortune, big wins, excitement, chance. Jackpot Prizes, Spin Bonus, Lucky Wheel"
+  },
+  {
+    "id": "game_0016",
+    "title": "Mystic Oak Slots",
+    "provider": "Silverleaf Studios",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Explore the enchanted forest for hidden treasures.",
+    "theme": "Fantasy",
+    "tags": [
+      "Free Spins",
+      "Bonus Rounds",
+      "Adventure"
+    ],
+    "volatility": "medium",
+    "rtp": 95.5,
+    "minBet": 0.1,
+    "maxBet": 100,
+    "features": [
+      "Expanding Wilds",
+      "Scatter Pays"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "Explore the enchanted forest for hidden treasures.",
+    "enrichedTheme": "Fantasy",
+    "enrichedTags": [
+      "Free Spins",
+      "Bonus Rounds",
+      "Adventure"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Mystic Oak Slots. slot. Fantasy. Explore the enchanted forest for hidden treasures.. Free Spins, Bonus Rounds, Adventure. Expanding Wilds, Scatter Pays"
+  },
+  {
+    "id": "game_0017",
+    "title": "High Stakes Poker",
+    "provider": "Redline Gaming",
+    "category": "video_poker",
+    "releaseYear": 2023,
+    "description": "Test your skill in this adrenaline-fueled poker showdown.",
+    "theme": "Casino",
+    "tags": [
+      "Betting",
+      "Strategy"
+    ],
+    "volatility": "high",
+    "rtp": 97,
+    "minBet": 1,
+    "maxBet": 500,
+    "features": [
+      "Double or Nothing",
+      "Royal Flush Bonus"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ],
+    "enrichedDescription": "Test your skill in this adrenaline-fueled poker showdown.",
+    "enrichedTheme": "Casino",
+    "enrichedTags": [
+      "Betting",
+      "Strategy",
+      "betting",
+      "strategy",
+      "poker"
+    ],
+    "enrichedVolatility": "high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "High Stakes Poker. video_poker. Casino. Test your skill in this adrenaline-fueled poker showdown.. Betting, Strategy, betting, strategy, poker. Double or Nothing, Royal Flush Bonus"
+  },
+  {
+    "id": "game_0018",
+    "title": "Treasure Cove Jackpot",
+    "provider": "Hollow Moon Games",
+    "category": "jackpot",
+    "releaseYear": 2022,
+    "description": "Dive deep to find the riches of the ocean.",
+    "theme": "Underwater Adventure",
+    "tags": [
+      "Jackpot",
+      "Adventure"
+    ],
+    "volatility": "very_high",
+    "rtp": 94.2,
+    "minBet": 0.25,
+    "maxBet": 50,
+    "features": [
+      "Progressive Jackpot",
+      "Respins"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ],
+    "enrichedDescription": "Dive deep to find the riches of the ocean.",
+    "enrichedTheme": "Underwater Adventure",
+    "enrichedTags": [
+      "Jackpot",
+      "Adventure",
+      "jackpot",
+      "adventure",
+      "ocean",
+      "treasures",
+      "progressive"
+    ],
+    "enrichedVolatility": "very_high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Treasure Cove Jackpot. jackpot. Underwater Adventure. Dive deep to find the riches of the ocean.. Jackpot, Adventure, jackpot, adventure, ocean, treasures, progressive. Progressive Jackpot, Respins"
+  },
+  {
+    "id": "game_0019",
+    "title": "Roulette Royale",
+    "provider": "Copper & Stone",
+    "category": "table",
+    "releaseYear": 2023,
+    "description": "The classic casino game with luxurious upgrades.",
+    "theme": "Classic",
+    "tags": [
+      "Roulette",
+      "Casino",
+      "VIP"
+    ],
+    "volatility": "medium",
+    "rtp": 97.3,
+    "minBet": 5,
+    "maxBet": 1000,
+    "features": [
+      "Multiple Camera Angles"
+    ],
+    "brandAvailability": [
+      "Bally Casino"
+    ],
+    "enrichedDescription": "The classic casino game with luxurious upgrades.",
+    "enrichedTheme": "Classic",
+    "enrichedTags": [
+      "Roulette",
+      "Casino",
+      "VIP"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Roulette Royale. table. Classic. The classic casino game with luxurious upgrades.. Roulette, Casino, VIP. Multiple Camera Angles"
+  },
+  {
+    "id": "game_0020",
+    "title": "Lucky Leprechaun's Loot",
+    "provider": "Vantage Play",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Find the pot of gold at the end of the rainbow!",
+    "theme": "St. Patrick's Day",
+    "tags": [
+      "Instant Win",
+      "Luck"
+    ],
+    "rtp": 92.5,
+    "minBet": 0.05,
+    "maxBet": 20,
+    "features": [],
+    "brandAvailability": [
+      "Monopoly Casino",
+      "Vera&John"
+    ],
+    "enrichedDescription": "Find the pot of gold at the end of the rainbow!",
+    "enrichedTheme": "St. Patrick's Day",
+    "enrichedTags": [
+      "Instant Win",
+      "Luck",
+      "instant win",
+      "luck",
+      "irish folklore"
+    ],
+    "enrichedVolatility": "low",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "generated"
+    },
+    "embeddingText": "Lucky Leprechaun's Loot. instant_win. St. Patrick's Day. Find the pot of gold at the end of the rainbow!. Instant Win, Luck, instant win, luck, irish folklore"
+  },
+  {
+    "id": "game_0021",
+    "title": "Desert Mirage Slots",
+    "provider": "Bright Coin Labs",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Uncover the secrets of the desert in this thrilling slot.",
+    "theme": "Adventure",
+    "tags": [
+      "Jackpots",
+      "Wilds"
+    ],
+    "volatility": "high",
+    "rtp": 96.8,
+    "minBet": 0.2,
+    "maxBet": 80,
+    "features": [
+      "Free Spins Bonus"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ],
+    "enrichedDescription": "Uncover the secrets of the desert in this thrilling slot.",
+    "enrichedTheme": "Adventure",
+    "enrichedTags": [
+      "Jackpots",
+      "Wilds",
+      "jackpots",
+      "wilds",
+      "free spins",
+      "treasures",
+      "desert"
+    ],
+    "enrichedVolatility": "high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Desert Mirage Slots. slot. Adventure. Uncover the secrets of the desert in this thrilling slot.. Jackpots, Wilds, jackpots, wilds, free spins, treasures, desert. Free Spins Bonus"
+  },
+  {
+    "id": "game_0022",
+    "title": "Dragon's Breath Baccarat",
+    "provider": "Crown & Anchor Studios",
+    "category": "live_dealer",
+    "releaseYear": 2023,
+    "description": "Experience the excitement of Baccarat with a fiery twist.",
+    "theme": "Fantasy",
+    "tags": [
+      "Baccarat",
+      "Live Dealer"
+    ],
+    "volatility": "medium",
+    "rtp": 98,
+    "minBet": 10,
+    "maxBet": 500,
+    "features": [
+      "Real-Time Interaction"
+    ],
+    "brandAvailability": [
+      "Bally Casino"
+    ],
+    "enrichedDescription": "Experience the excitement of Baccarat with a fiery twist.",
+    "enrichedTheme": "Fantasy",
+    "enrichedTags": [
+      "Baccarat",
+      "Live Dealer",
+      "baccarat",
+      "live dealer",
+      "fantasy",
+      "interactive"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Dragon's Breath Baccarat. live_dealer. Fantasy. Experience the excitement of Baccarat with a fiery twist.. Baccarat, Live Dealer, baccarat, live dealer, fantasy, interactive. Real-Time Interaction"
+  },
+  {
+    "id": "game_0023",
+    "title": "Fortune Genie",
+    "provider": "Nightjar Interactive",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Rub the lamp and unleash magical wins.",
+    "theme": "Arabian Nights",
+    "tags": [
+      "Free Spins",
+      "Jackpots"
+    ],
+    "volatility": "medium",
+    "rtp": 95,
+    "minBet": 0.15,
+    "maxBet": 150,
+    "features": [
+      "Wild Symbols",
+      "Bonus Wheel"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ],
+    "enrichedDescription": "Rub the lamp and unleash magical wins.",
+    "enrichedTheme": "Arabian Nights",
+    "enrichedTags": [
+      "Free Spins",
+      "Jackpots",
+      "free spins",
+      "jackpots",
+      "wild symbols",
+      "bonus wheel"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Fortune Genie. slot. Arabian Nights. Rub the lamp and unleash magical wins.. Free Spins, Jackpots, free spins, jackpots, wild symbols, bonus wheel. Wild Symbols, Bonus Wheel"
+  },
+  {
+    "id": "game_0024",
+    "title": "Crown of Cards",
+    "provider": "Hollow Moon Games",
+    "category": "table",
+    "releaseYear": 2023,
+    "description": "Master the art of card strategy in this captivating game.",
+    "theme": "Medieval",
+    "tags": [
+      "Strategy",
+      "Cards"
+    ],
+    "volatility": "high",
+    "rtp": 96.5,
+    "minBet": 2,
+    "maxBet": 200,
+    "features": [
+      "Unique Card Deck"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet",
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "Master the art of card strategy in this captivating game.",
+    "enrichedTheme": "Medieval",
+    "enrichedTags": [
+      "Strategy",
+      "Cards",
+      "strategy",
+      "cards",
+      "tactics",
+      "competition"
+    ],
+    "enrichedVolatility": "high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Crown of Cards. table. Medieval. Master the art of card strategy in this captivating game.. Strategy, Cards, strategy, cards, tactics, competition. Unique Card Deck"
+  },
+  {
+    "id": "game_0025",
+    "title": "Enchanted Forest Bingo",
+    "provider": "Redline Gaming",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Join the woodland creatures in a fun game of Bingo.",
+    "theme": "Fantasy",
+    "tags": [
+      "Bingo",
+      "Instant Win",
+      "Fun"
+    ],
+    "rtp": 89,
+    "minBet": 0.1,
+    "maxBet": 15,
+    "features": [],
+    "brandAvailability": [
+      "Bally Casino"
+    ],
+    "enrichedDescription": "Join the woodland creatures in a fun game of Bingo.",
+    "enrichedTheme": "Fantasy",
+    "enrichedTags": [
+      "Bingo",
+      "Instant Win",
+      "Fun"
+    ],
+    "enrichedVolatility": "low",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "generated"
+    },
+    "embeddingText": "Enchanted Forest Bingo. instant_win. Fantasy. Join the woodland creatures in a fun game of Bingo.. Bingo, Instant Win, Fun"
+  },
+  {
+    "id": "game_0026",
+    "title": "Mystical Forest Quest",
+    "provider": "Silverleaf Studios",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Venture into a magical forest where enchanting creatures await.",
+    "theme": "Fantasy",
+    "tags": [
+      "Free Spins",
+      "wilds",
+      "adventure"
+    ],
+    "volatility": "medium",
+    "rtp": 95.5,
+    "minBet": 0.1,
+    "maxBet": 100,
+    "features": [
+      "Wild Symbols",
+      "Free Spins Bonus"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "Venture into a magical forest where enchanting creatures await.",
+    "enrichedTheme": "Fantasy",
+    "enrichedTags": [
+      "Free Spins",
+      "wilds",
+      "adventure"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Mystical Forest Quest. slot. Fantasy. Venture into a magical forest where enchanting creatures await.. Free Spins, wilds, adventure. Wild Symbols, Free Spins Bonus"
+  },
+  {
+    "id": "game_0027",
+    "title": "Neon Racer Roulette",
+    "provider": "Redline Gaming",
+    "category": "live_dealer",
+    "releaseYear": 2023,
+    "description": "Experience the thrill of racing with a twist on classic roulette.",
+    "theme": "Futuristic",
+    "tags": [
+      "Live Dealer",
+      "Roulette"
+    ],
+    "features": [
+      "Real-time Bets",
+      "Live Streaming"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ],
+    "enrichedDescription": "Experience the thrill of racing with a twist on classic roulette.",
+    "enrichedTheme": "Futuristic",
+    "enrichedTags": [
+      "Live Dealer",
+      "Roulette",
+      "live dealer",
+      "roulette",
+      "racing",
+      "real-time bets",
+      "live streaming"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "generated"
+    },
+    "embeddingText": "Neon Racer Roulette. live_dealer. Futuristic. Experience the thrill of racing with a twist on classic roulette.. Live Dealer, Roulette, live dealer, roulette, racing, real-time bets, live streaming. Real-time Bets, Live Streaming"
+  },
+  {
+    "id": "game_0028",
+    "title": "Treasure of the Deep",
+    "provider": "Nightjar Interactive",
+    "category": "jackpot",
+    "releaseYear": 2023,
+    "description": "Dive into the ocean to discover hidden treasures and massive jackpots.",
+    "theme": "Underwater Adventure",
+    "tags": [
+      "Jackpot",
+      "treasure",
+      "ocean"
+    ],
+    "volatility": "high",
+    "rtp": 94,
+    "minBet": 0.2,
+    "maxBet": 50,
+    "features": [
+      "Progressive Jackpot"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ],
+    "enrichedDescription": "Dive into the ocean to discover hidden treasures and massive jackpots.",
+    "enrichedTheme": "Underwater Adventure",
+    "enrichedTags": [
+      "Jackpot",
+      "treasure",
+      "ocean"
+    ],
+    "enrichedVolatility": "high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Treasure of the Deep. jackpot. Underwater Adventure. Dive into the ocean to discover hidden treasures and massive jackpots.. Jackpot, treasure, ocean. Progressive Jackpot"
+  },
+  {
+    "id": "game_0029",
+    "title": "Jungle Wilds",
+    "provider": "Copper & Stone",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Explore the jungle and unlock hidden wilds for exciting wins.",
+    "theme": "Adventure",
+    "tags": [
+      "wilds",
+      "jungle",
+      "exploration"
+    ],
+    "volatility": "low",
+    "rtp": 96.2,
+    "minBet": 0.05,
+    "maxBet": 25,
+    "features": [
+      "Sticky Wilds"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino",
+      "Bally Casino"
+    ],
+    "enrichedDescription": "Explore the jungle and unlock hidden wilds for exciting wins.",
+    "enrichedTheme": "Adventure",
+    "enrichedTags": [
+      "wilds",
+      "jungle",
+      "exploration"
+    ],
+    "enrichedVolatility": "low",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Jungle Wilds. slot. Adventure. Explore the jungle and unlock hidden wilds for exciting wins.. wilds, jungle, exploration. Sticky Wilds"
+  },
+  {
+    "id": "game_0030",
+    "title": "Fortune's Bounty",
+    "provider": "Vantage Play",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Scratch and reveal fortune in this exciting instant win game.",
+    "theme": "Treasure Hunt",
+    "tags": [
+      "Instant Win",
+      "Scratch Card"
+    ],
+    "features": [
+      "Reveal Bonus"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ],
+    "enrichedDescription": "Scratch and reveal fortune in this exciting instant win game.",
+    "enrichedTheme": "Treasure Hunt",
+    "enrichedTags": [
+      "Instant Win",
+      "Scratch Card",
+      "instant win",
+      "scratch card",
+      "treasure"
+    ],
+    "enrichedVolatility": "low",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "generated"
+    },
+    "embeddingText": "Fortune's Bounty. instant_win. Treasure Hunt. Scratch and reveal fortune in this exciting instant win game.. Instant Win, Scratch Card, instant win, scratch card, treasure. Reveal Bonus"
+  },
+  {
+    "id": "game_0031",
+    "title": "Epic Poker Showdown",
+    "provider": "Hollow Moon Games",
+    "category": "video_poker",
+    "releaseYear": 2023,
+    "description": "Test your skills against others in this competitive video poker game.",
+    "theme": "Casino",
+    "tags": [
+      "Poker",
+      "Competitive"
+    ],
+    "volatility": "medium",
+    "rtp": 97,
+    "minBet": 1,
+    "maxBet": 100,
+    "features": [
+      "Multihand Option"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet",
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "Test your skills against others in this competitive video poker game.",
+    "enrichedTheme": "Casino",
+    "enrichedTags": [
+      "Poker",
+      "Competitive",
+      "poker",
+      "competitive",
+      "video poker"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Epic Poker Showdown. video_poker. Casino. Test your skills against others in this competitive video poker game.. Poker, Competitive, poker, competitive, video poker. Multihand Option"
+  },
+  {
+    "id": "game_0032",
+    "title": "Astro Slots",
+    "provider": "Crown & Anchor Studios",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Spin your way through the galaxy in this cosmic themed slot.",
+    "theme": "Space",
+    "tags": [
+      "space",
+      "galaxy",
+      "slots"
+    ],
+    "volatility": "high",
+    "rtp": 93.5,
+    "minBet": 0.15,
+    "maxBet": 75,
+    "features": [
+      "Bonus Rounds"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ],
+    "enrichedDescription": "Spin your way through the galaxy in this cosmic themed slot.",
+    "enrichedTheme": "Space",
+    "enrichedTags": [
+      "space",
+      "galaxy",
+      "slots"
+    ],
+    "enrichedVolatility": "high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Astro Slots. slot. Space. Spin your way through the galaxy in this cosmic themed slot.. space, galaxy, slots. Bonus Rounds"
+  },
+  {
+    "id": "game_0033",
+    "title": "Royal Blackjack",
+    "provider": "Bright Coin Labs",
+    "category": "table",
+    "releaseYear": 2023,
+    "description": "Enjoy a classic blackjack experience with a royal twist.",
+    "theme": "Classic",
+    "tags": [
+      "Blackjack",
+      "Table Game"
+    ],
+    "features": [
+      "Side Bets",
+      "Double Down"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "Enjoy a classic blackjack experience with a royal twist.",
+    "enrichedTheme": "Classic",
+    "enrichedTags": [
+      "Blackjack",
+      "Table Game",
+      "blackjack",
+      "table game",
+      "card game",
+      "casino"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "generated"
+    },
+    "embeddingText": "Royal Blackjack. table. Classic. Enjoy a classic blackjack experience with a royal twist.. Blackjack, Table Game, blackjack, table game, card game, casino. Side Bets, Double Down"
+  },
+  {
+    "id": "game_0034",
+    "title": "Winter Wonderland Spins",
+    "provider": "Silverleaf Studios",
+    "category": "jackpot",
+    "releaseYear": 2023,
+    "description": "Celebrate the season with festive jackpots and cozy wins.",
+    "theme": "Holiday",
+    "tags": [
+      "Jackpot",
+      "Holiday",
+      "winter"
+    ],
+    "volatility": "very_high",
+    "rtp": 92,
+    "minBet": 0.25,
+    "maxBet": 60,
+    "features": [
+      "Festive Bonuses"
+    ],
+    "brandAvailability": [
+      "Bally Casino"
+    ],
+    "enrichedDescription": "Celebrate the season with festive jackpots and cozy wins.",
+    "enrichedTheme": "Holiday",
+    "enrichedTags": [
+      "Jackpot",
+      "Holiday",
+      "winter"
+    ],
+    "enrichedVolatility": "very_high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Winter Wonderland Spins. jackpot. Holiday. Celebrate the season with festive jackpots and cozy wins.. Jackpot, Holiday, winter. Festive Bonuses"
+  },
+  {
+    "id": "game_0035",
+    "title": "Desert Fortune",
+    "provider": "Copper & Stone",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Uncover instant riches in the vast desert landscape.",
+    "theme": "Desert",
+    "tags": [
+      "Instant Win",
+      "Desert",
+      "Gold"
+    ],
+    "features": [
+      "Quick Wins"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ],
+    "enrichedDescription": "Uncover instant riches in the vast desert landscape.",
+    "enrichedTheme": "Desert",
+    "enrichedTags": [
+      "Instant Win",
+      "Desert",
+      "Gold"
+    ],
+    "enrichedVolatility": "low",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "generated"
+    },
+    "embeddingText": "Desert Fortune. instant_win. Desert. Uncover instant riches in the vast desert landscape.. Instant Win, Desert, Gold. Quick Wins"
+  },
+  {
+    "id": "game_0036",
+    "title": "Mystic Valley",
+    "provider": "Silverleaf Studios",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Explore the enchanted forest with hidden treasures.",
+    "theme": "Fantasy",
+    "tags": [
+      "free spins",
+      "wilds",
+      "multiplier"
+    ],
+    "volatility": "medium",
+    "rtp": 95.5,
+    "minBet": 0.1,
+    "maxBet": 100,
+    "features": [
+      "Free Spins Bonus",
+      "Wild Symbols"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Vera&John"
+    ],
+    "enrichedDescription": "Explore the enchanted forest with hidden treasures.",
+    "enrichedTheme": "Fantasy",
+    "enrichedTags": [
+      "free spins",
+      "wilds",
+      "multiplier"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Mystic Valley. slot. Fantasy. Explore the enchanted forest with hidden treasures.. free spins, wilds, multiplier. Free Spins Bonus, Wild Symbols"
+  },
+  {
+    "id": "game_0037",
+    "title": "Neon Rush",
+    "provider": "Redline Gaming",
+    "category": "jackpot",
+    "releaseYear": 2022,
+    "description": "Chase glowing prizes in a vibrant neon world.",
+    "theme": "Retro",
+    "tags": [
+      "jackpot",
+      "neon",
+      "high stakes"
+    ],
+    "volatility": "high",
+    "rtp": 94.8,
+    "minBet": 1,
+    "maxBet": 50,
+    "features": [
+      "Jackpot Wheel",
+      "Bonus Rounds"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "Chase glowing prizes in a vibrant neon world.",
+    "enrichedTheme": "Retro",
+    "enrichedTags": [
+      "jackpot",
+      "neon",
+      "high stakes"
+    ],
+    "enrichedVolatility": "high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Neon Rush. jackpot. Retro. Chase glowing prizes in a vibrant neon world.. jackpot, neon, high stakes. Jackpot Wheel, Bonus Rounds"
+  },
+  {
+    "id": "game_0038",
+    "title": "Pirate's Duel",
+    "provider": "Nightjar Interactive",
+    "category": "table",
+    "releaseYear": 2023,
+    "description": "Outsmart your opponent in this high-seas card showdown.",
+    "theme": "Adventure",
+    "tags": [
+      "card game",
+      "strategic",
+      "pirates"
+    ],
+    "volatility": "medium",
+    "rtp": 96.2,
+    "minBet": 5,
+    "maxBet": 250,
+    "features": [
+      "Duel Mode",
+      "Treasure Pot"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ],
+    "enrichedDescription": "Outsmart your opponent in this high-seas card showdown.",
+    "enrichedTheme": "Adventure",
+    "enrichedTags": [
+      "card game",
+      "strategic",
+      "pirates"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Pirate's Duel. table. Adventure. Outsmart your opponent in this high-seas card showdown.. card game, strategic, pirates. Duel Mode, Treasure Pot"
+  },
+  {
+    "id": "game_0039",
+    "title": "Cosmic Spin",
+    "provider": "Copper & Stone",
+    "category": "instant_win",
+    "releaseYear": 2021,
+    "description": "Instant prizes await in this intergalactic adventure.",
+    "theme": "Space",
+    "tags": [
+      "instant win",
+      "space",
+      "easy play"
+    ],
+    "volatility": "low",
+    "rtp": 92,
+    "minBet": 0.05,
+    "maxBet": 25,
+    "features": [
+      "Quick Win",
+      "Astro Bonus"
+    ],
+    "brandAvailability": [
+      "Bally Casino"
+    ],
+    "enrichedDescription": "Instant prizes await in this intergalactic adventure.",
+    "enrichedTheme": "Space",
+    "enrichedTags": [
+      "instant win",
+      "space",
+      "easy play"
+    ],
+    "enrichedVolatility": "low",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Cosmic Spin. instant_win. Space. Instant prizes await in this intergalactic adventure.. instant win, space, easy play. Quick Win, Astro Bonus"
+  },
+  {
+    "id": "game_0040",
+    "title": "Kingdom of Cards",
+    "provider": "Vantage Play",
+    "category": "live_dealer",
+    "releaseYear": 2023,
+    "description": "Join live dealers in a royal card game experience.",
+    "theme": "Royalty",
+    "tags": [
+      "live dealer",
+      "interactive",
+      "cards"
+    ],
+    "features": [
+      "Live Streaming",
+      "Chat Feature"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino",
+      "Vera&John"
+    ],
+    "enrichedDescription": "Join live dealers in a royal card game experience.",
+    "enrichedTheme": "Royalty",
+    "enrichedTags": [
+      "live dealer",
+      "interactive",
+      "cards"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "generated"
+    },
+    "embeddingText": "Kingdom of Cards. live_dealer. Royalty. Join live dealers in a royal card game experience.. live dealer, interactive, cards. Live Streaming, Chat Feature"
+  },
+  {
+    "id": "game_0041",
+    "title": "Treasure Tides",
+    "provider": "Hollow Moon Games",
+    "category": "video_poker",
+    "releaseYear": 2022,
+    "description": "Test your skills in this ocean-themed video poker game.",
+    "theme": "Ocean",
+    "tags": [
+      "poker",
+      "treasure",
+      "high scores"
+    ],
+    "volatility": "medium",
+    "rtp": 96.5,
+    "minBet": 0.5,
+    "maxBet": 100,
+    "features": [
+      "High Hand Bonus"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet",
+      "Vera&John"
+    ],
+    "enrichedDescription": "Test your skills in this ocean-themed video poker game.",
+    "enrichedTheme": "Ocean",
+    "enrichedTags": [
+      "poker",
+      "treasure",
+      "high scores"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Treasure Tides. video_poker. Ocean. Test your skills in this ocean-themed video poker game.. poker, treasure, high scores. High Hand Bonus"
+  },
+  {
+    "id": "game_0042",
+    "title": "Fortune's Forge",
+    "provider": "Crown & Anchor Studios",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Unleash the power of the forge and win big.",
+    "theme": "Medieval",
+    "tags": [
+      "free spins",
+      "forge",
+      "mythical"
+    ],
+    "volatility": "high",
+    "rtp": 93.7,
+    "minBet": 0.2,
+    "maxBet": 200,
+    "features": [
+      "Free Spins",
+      "Bonus Games"
+    ],
+    "brandAvailability": [
+      "Bally Casino"
+    ],
+    "enrichedDescription": "Unleash the power of the forge and win big.",
+    "enrichedTheme": "Medieval",
+    "enrichedTags": [
+      "free spins",
+      "forge",
+      "mythical"
+    ],
+    "enrichedVolatility": "high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Fortune's Forge. slot. Medieval. Unleash the power of the forge and win big.. free spins, forge, mythical. Free Spins, Bonus Games"
+  },
+  {
+    "id": "game_0043",
+    "title": "Emerald Enigma",
+    "provider": "Bright Coin Labs",
+    "category": "jackpot",
+    "releaseYear": 2023,
+    "description": "Solve puzzles for a chance to win the emerald jackpot.",
+    "theme": "Mystery",
+    "tags": [
+      "jackpot",
+      "mystery",
+      "puzzles"
+    ],
+    "volatility": "very_high",
+    "rtp": 91,
+    "minBet": 0.5,
+    "maxBet": 150,
+    "features": [
+      "Progressive Jackpot",
+      "Mystery Bonus"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "Solve puzzles for a chance to win the emerald jackpot.",
+    "enrichedTheme": "Mystery",
+    "enrichedTags": [
+      "jackpot",
+      "mystery",
+      "puzzles"
+    ],
+    "enrichedVolatility": "very_high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Emerald Enigma. jackpot. Mystery. Solve puzzles for a chance to win the emerald jackpot.. jackpot, mystery, puzzles. Progressive Jackpot, Mystery Bonus"
+  },
+  {
+    "id": "game_0044",
+    "title": "Spin & Win Safari",
+    "provider": "Silverleaf Studios",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Enter the savannah for wild instant prizes.",
+    "theme": "Safari",
+    "tags": [
+      "instant win",
+      "safari",
+      "wildlife"
+    ],
+    "volatility": "low",
+    "rtp": 90.3,
+    "minBet": 0.1,
+    "maxBet": 20,
+    "features": [
+      "Instant Prizes"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ],
+    "enrichedDescription": "Enter the savannah for wild instant prizes.",
+    "enrichedTheme": "Safari",
+    "enrichedTags": [
+      "instant win",
+      "safari",
+      "wildlife"
+    ],
+    "enrichedVolatility": "low",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Spin & Win Safari. instant_win. Safari. Enter the savannah for wild instant prizes.. instant win, safari, wildlife. Instant Prizes"
+  },
+  {
+    "id": "game_0045",
+    "title": "Dragon's Bounty",
+    "provider": "Copper & Stone",
+    "category": "video_poker",
+    "releaseYear": 2022,
+    "description": "Venture into a world of dragons and poker.",
+    "theme": "Fantasy",
+    "tags": [
+      "video poker",
+      "dragons",
+      "adventure"
+    ],
+    "volatility": "medium",
+    "rtp": 97,
+    "minBet": 1,
+    "maxBet": 100,
+    "features": [
+      "Bonus Payouts"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ],
+    "enrichedDescription": "Venture into a world of dragons and poker.",
+    "enrichedTheme": "Fantasy",
+    "enrichedTags": [
+      "video poker",
+      "dragons",
+      "adventure"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Dragon's Bounty. video_poker. Fantasy. Venture into a world of dragons and poker.. video poker, dragons, adventure. Bonus Payouts"
+  },
+  {
+    "id": "game_0046",
+    "title": "Mystic Forest Quest",
+    "provider": "Silverleaf Studios",
+    "category": "slot",
+    "releaseYear": 2022,
+    "description": "Embark on a magical journey through an enchanted forest filled with hidden treasures.",
+    "theme": "Fantasy",
+    "tags": [
+      "free spins",
+      "wilds",
+      "bonus rounds"
+    ],
+    "volatility": "medium",
+    "rtp": 95.2,
+    "minBet": 0.2,
+    "maxBet": 100,
+    "features": [
+      "Free Spins Bonus",
+      "Multipliers"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Vera&John"
+    ],
+    "enrichedDescription": "Embark on a magical journey through an enchanted forest filled with hidden treasures.",
+    "enrichedTheme": "Fantasy",
+    "enrichedTags": [
+      "free spins",
+      "wilds",
+      "bonus rounds"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Mystic Forest Quest. slot. Fantasy. Embark on a magical journey through an enchanted forest filled with hidden treasures.. free spins, wilds, bonus rounds. Free Spins Bonus, Multipliers"
+  },
+  {
+    "id": "game_0047",
+    "title": "Fortune's Roulette",
+    "provider": "Redline Gaming",
+    "category": "table",
+    "releaseYear": 2023,
+    "description": "Experience classic roulette with a twist and the chance to win multipliers.",
+    "theme": "Casino",
+    "tags": [
+      "multipliers",
+      "classic",
+      "high stakes"
+    ],
+    "volatility": "high",
+    "rtp": 94.6,
+    "minBet": 1,
+    "maxBet": 500,
+    "features": [
+      "Multiplier Bets"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ],
+    "enrichedDescription": "Experience classic roulette with a twist and the chance to win multipliers.",
+    "enrichedTheme": "Casino",
+    "enrichedTags": [
+      "multipliers",
+      "classic",
+      "high stakes"
+    ],
+    "enrichedVolatility": "high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Fortune's Roulette. table. Casino. Experience classic roulette with a twist and the chance to win multipliers.. multipliers, classic, high stakes. Multiplier Bets"
+  },
+  {
+    "id": "game_0048",
+    "title": "Treasure Island Adventure",
+    "provider": "Nightjar Interactive",
+    "category": "jackpot",
+    "releaseYear": 2021,
+    "description": "Join pirates on a quest for hidden treasures with a massive progressive jackpot.",
+    "theme": "Adventure",
+    "tags": [
+      "progressive",
+      "pirates",
+      "treasure"
+    ],
+    "volatility": "very_high",
+    "rtp": 92.5,
+    "minBet": 0.5,
+    "maxBet": 200,
+    "features": [
+      "Progressive Jackpot"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino",
+      "Vera&John"
+    ],
+    "enrichedDescription": "Join pirates on a quest for hidden treasures with a massive progressive jackpot.",
+    "enrichedTheme": "Adventure",
+    "enrichedTags": [
+      "progressive",
+      "pirates",
+      "treasure"
+    ],
+    "enrichedVolatility": "very_high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Treasure Island Adventure. jackpot. Adventure. Join pirates on a quest for hidden treasures with a massive progressive jackpot.. progressive, pirates, treasure. Progressive Jackpot"
+  },
+  {
+    "id": "game_0049",
+    "title": "Gem Collector's Paradise",
+    "provider": "Copper & Stone",
+    "category": "instant_win",
+    "releaseYear": 2022,
+    "description": "Match gems and win instant prizes in this vibrant instant win game.",
+    "theme": "Gems",
+    "tags": [
+      "instant win",
+      "gems",
+      "fun"
+    ],
+    "volatility": "low",
+    "rtp": 96.8,
+    "minBet": 0.1,
+    "maxBet": 50,
+    "features": [],
+    "brandAvailability": [
+      "Bally Casino"
+    ],
+    "enrichedDescription": "Match gems and win instant prizes in this vibrant instant win game.",
+    "enrichedTheme": "Gems",
+    "enrichedTags": [
+      "instant win",
+      "gems",
+      "fun"
+    ],
+    "enrichedVolatility": "low",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Gem Collector's Paradise. instant_win. Gems. Match gems and win instant prizes in this vibrant instant win game.. instant win, gems, fun"
+  },
+  {
+    "id": "game_0050",
+    "title": "Royal Baccarat Showdown",
+    "provider": "Vantage Play",
+    "category": "live_dealer",
+    "releaseYear": 2023,
+    "description": "Engage in a thrilling live dealer baccarat experience.",
+    "theme": "Casino",
+    "tags": [
+      "live dealer",
+      "baccarat",
+      "VIP"
+    ],
+    "volatility": "medium",
+    "rtp": 98.7,
+    "minBet": 5,
+    "maxBet": 1000,
+    "features": [
+      "Live Dealer Interactions"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ],
+    "enrichedDescription": "Engage in a thrilling live dealer baccarat experience.",
+    "enrichedTheme": "Casino",
+    "enrichedTags": [
+      "live dealer",
+      "baccarat",
+      "VIP"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Royal Baccarat Showdown. live_dealer. Casino. Engage in a thrilling live dealer baccarat experience.. live dealer, baccarat, VIP. Live Dealer Interactions"
+  },
+  {
+    "id": "game_0051",
+    "title": "Ancient Egypt Slots",
+    "provider": "Hollow Moon Games",
+    "category": "slot",
+    "releaseYear": 2021,
+    "description": "Uncover the riches of Ancient Egypt in this captivating slot game.",
+    "theme": "Ancient Egypt",
+    "tags": [
+      "free spins",
+      "wilds",
+      "scatters"
+    ],
+    "volatility": "medium",
+    "rtp": 93,
+    "minBet": 0.25,
+    "maxBet": 75,
+    "features": [
+      "Free Spins",
+      "Wild Symbols"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "Uncover the riches of Ancient Egypt in this captivating slot game.",
+    "enrichedTheme": "Ancient Egypt",
+    "enrichedTags": [
+      "free spins",
+      "wilds",
+      "scatters"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Ancient Egypt Slots. slot. Ancient Egypt. Uncover the riches of Ancient Egypt in this captivating slot game.. free spins, wilds, scatters. Free Spins, Wild Symbols"
+  },
+  {
+    "id": "game_0052",
+    "title": "Keno Delight",
+    "provider": "Crown & Anchor Studios",
+    "category": "video_poker",
+    "releaseYear": 2022,
+    "description": "Enjoy a classic Keno game with a variety of betting options.",
+    "theme": "Lottery",
+    "tags": [
+      "keno",
+      "lottery",
+      "easy play"
+    ],
+    "volatility": "low",
+    "rtp": 97.4,
+    "minBet": 0.1,
+    "maxBet": 100,
+    "features": [],
+    "brandAvailability": [
+      "Vera&John"
+    ],
+    "enrichedDescription": "Enjoy a classic Keno game with a variety of betting options.",
+    "enrichedTheme": "Lottery",
+    "enrichedTags": [
+      "keno",
+      "lottery",
+      "easy play"
+    ],
+    "enrichedVolatility": "low",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Keno Delight. video_poker. Lottery. Enjoy a classic Keno game with a variety of betting options.. keno, lottery, easy play"
+  },
+  {
+    "id": "game_0053",
+    "title": "Underwater Treasure Hunt",
+    "provider": "Bright Coin Labs",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Dive deep for underwater treasures in this engaging instant win game.",
+    "theme": "Ocean",
+    "tags": [
+      "instant win",
+      "ocean",
+      "treasure hunt"
+    ],
+    "volatility": "medium",
+    "rtp": 95.5,
+    "minBet": 0.05,
+    "maxBet": 20,
+    "features": [
+      "Instant Prizes"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "Dive deep for underwater treasures in this engaging instant win game.",
+    "enrichedTheme": "Ocean",
+    "enrichedTags": [
+      "instant win",
+      "ocean",
+      "treasure hunt"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Underwater Treasure Hunt. instant_win. Ocean. Dive deep for underwater treasures in this engaging instant win game.. instant win, ocean, treasure hunt. Instant Prizes"
+  },
+  {
+    "id": "game_0054",
+    "title": "Zombie Apocalypse Poker",
+    "provider": "Silverleaf Studios",
+    "category": "video_poker",
+    "releaseYear": 2022,
+    "description": "Survive the zombie apocalypse while playing thrilling poker hands.",
+    "theme": "Horror",
+    "tags": [
+      "zombies",
+      "poker",
+      "survival"
+    ],
+    "volatility": "high",
+    "rtp": 94.9,
+    "minBet": 1,
+    "maxBet": 100,
+    "features": [
+      "Bonus Rounds"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet",
+      "Vera&John"
+    ],
+    "enrichedDescription": "Survive the zombie apocalypse while playing thrilling poker hands.",
+    "enrichedTheme": "Horror",
+    "enrichedTags": [
+      "zombies",
+      "poker",
+      "survival"
+    ],
+    "enrichedVolatility": "high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Zombie Apocalypse Poker. video_poker. Horror. Survive the zombie apocalypse while playing thrilling poker hands.. zombies, poker, survival. Bonus Rounds"
+  },
+  {
+    "id": "game_0055",
+    "title": "Festival of Fortune",
+    "provider": "Copper & Stone",
+    "category": "jackpot",
+    "releaseYear": 2023,
+    "description": "Celebrate life with vibrant visuals and a chance at a giant jackpot!",
+    "theme": "Carnival",
+    "tags": [
+      "jackpot",
+      "carnival",
+      "celebration"
+    ],
+    "volatility": "very_high",
+    "rtp": 91.8,
+    "minBet": 0.5,
+    "maxBet": 500,
+    "features": [
+      "Jackpot Features"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "Celebrate life with vibrant visuals and a chance at a giant jackpot!",
+    "enrichedTheme": "Carnival",
+    "enrichedTags": [
+      "jackpot",
+      "carnival",
+      "celebration"
+    ],
+    "enrichedVolatility": "very_high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Festival of Fortune. jackpot. Carnival. Celebrate life with vibrant visuals and a chance at a giant jackpot!. jackpot, carnival, celebration. Jackpot Features"
+  },
+  {
+    "id": "game_0056",
+    "title": "Mystic Horizon",
+    "provider": "Silverleaf Studios",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Explore a vibrant world filled with magical creatures and adventures.",
+    "theme": "Fantasy",
+    "tags": [
+      "Free Spins",
+      "magical creatures",
+      "adventure"
+    ],
+    "volatility": "medium",
+    "rtp": 95.5,
+    "minBet": 0.2,
+    "maxBet": 50,
+    "features": [
+      "Wild Symbols",
+      "Bonus Rounds",
+      "Free Spins Bonus"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "Explore a vibrant world filled with magical creatures and adventures.",
+    "enrichedTheme": "Fantasy",
+    "enrichedTags": [
+      "Free Spins",
+      "magical creatures",
+      "adventure"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Mystic Horizon. slot. Fantasy. Explore a vibrant world filled with magical creatures and adventures.. Free Spins, magical creatures, adventure. Wild Symbols, Bonus Rounds, Free Spins Bonus"
+  },
+  {
+    "id": "game_0057",
+    "title": "Iron Will Roulette",
+    "provider": "Redline Gaming",
+    "category": "table",
+    "releaseYear": 2022,
+    "description": "A thrilling twist on traditional roulette with unique betting options.",
+    "theme": "Classic Casino",
+    "tags": [
+      "Roulette",
+      "classic",
+      "Casino"
+    ],
+    "volatility": "low",
+    "rtp": 97.3,
+    "minBet": 1,
+    "maxBet": 500,
+    "features": [
+      "Live Bets",
+      "Multiple Wheel Options"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ],
+    "enrichedDescription": "A thrilling twist on traditional roulette with unique betting options.",
+    "enrichedTheme": "Classic Casino",
+    "enrichedTags": [
+      "Roulette",
+      "classic",
+      "Casino"
+    ],
+    "enrichedVolatility": "low",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Iron Will Roulette. table. Classic Casino. A thrilling twist on traditional roulette with unique betting options.. Roulette, classic, Casino. Live Bets, Multiple Wheel Options"
+  },
+  {
+    "id": "game_0058",
+    "title": "Treasure of the Deep",
+    "provider": "Nightjar Interactive",
+    "category": "jackpot",
+    "releaseYear": 2023,
+    "description": "Dive deep into the ocean to uncover hidden treasures and massive jackpots.",
+    "theme": "Underwater Adventure",
+    "tags": [
+      "Jackpot",
+      "ocean",
+      "treasure"
+    ],
+    "volatility": "high",
+    "rtp": 94.2,
+    "minBet": 0.5,
+    "maxBet": 100,
+    "features": [
+      "Progressive Jackpot",
+      "Treasure Hunt Bonus"
+    ],
+    "brandAvailability": [
+      "Vera&John",
+      "Bally Casino"
+    ],
+    "enrichedDescription": "Dive deep into the ocean to uncover hidden treasures and massive jackpots.",
+    "enrichedTheme": "Underwater Adventure",
+    "enrichedTags": [
+      "Jackpot",
+      "ocean",
+      "treasure"
+    ],
+    "enrichedVolatility": "high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Treasure of the Deep. jackpot. Underwater Adventure. Dive deep into the ocean to uncover hidden treasures and massive jackpots.. Jackpot, ocean, treasure. Progressive Jackpot, Treasure Hunt Bonus"
+  },
+  {
+    "id": "game_0059",
+    "title": "Duel of Cards",
+    "provider": "Copper & Stone",
+    "category": "live_dealer",
+    "releaseYear": 2023,
+    "description": "Face off against a live dealer in this exciting card showdown.",
+    "theme": "Battle",
+    "tags": [
+      "Live Dealer",
+      "cards",
+      "battle"
+    ],
+    "volatility": "very_high",
+    "features": [
+      "Real-Time Play",
+      "Side Bets"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "Face off against a live dealer in this exciting card showdown.",
+    "enrichedTheme": "Battle",
+    "enrichedTags": [
+      "Live Dealer",
+      "cards",
+      "battle"
+    ],
+    "enrichedVolatility": "very_high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Duel of Cards. live_dealer. Battle. Face off against a live dealer in this exciting card showdown.. Live Dealer, cards, battle. Real-Time Play, Side Bets"
+  },
+  {
+    "id": "game_0060",
+    "title": "Flaming Coin Frenzy",
+    "provider": "Bright Coin Labs",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "A fast-paced instant win game where every spin could ignite big rewards.",
+    "theme": "Fire & Coins",
+    "tags": [
+      "Instant Win",
+      "fast-paced",
+      "fire"
+    ],
+    "volatility": "medium",
+    "rtp": 92,
+    "minBet": 0.1,
+    "maxBet": 20,
+    "features": [
+      "Instant Payouts",
+      "Spin to Win"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ],
+    "enrichedDescription": "A fast-paced instant win game where every spin could ignite big rewards.",
+    "enrichedTheme": "Fire & Coins",
+    "enrichedTags": [
+      "Instant Win",
+      "fast-paced",
+      "fire"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "source",
+      "volatility": "source"
+    },
+    "embeddingText": "Flaming Coin Frenzy. instant_win. Fire & Coins. A fast-paced instant win game where every spin could ignite big rewards.. Instant Win, fast-paced, fire. Instant Payouts, Spin to Win"
+  },
+  {
+    "id": "game_0061",
+    "title": "Starlit Safari",
+    "provider": "Copper & Stone",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Venture into the wild under the stars.",
+    "theme": "Safari",
+    "tags": [
+      "wildlife",
+      "adventure"
+    ],
+    "volatility": "medium",
+    "features": [
+      "wild symbols"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ],
+    "enrichedDescription": "Venture into the wild under the stars.",
+    "enrichedTheme": "Safari",
+    "enrichedTags": [
+      "wildlife",
+      "adventure",
+      "slot"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Starlit Safari. slot. Safari. Venture into the wild under the stars.. wildlife, adventure, slot. wild symbols"
+  },
+  {
+    "id": "game_0062",
+    "title": "Crystal Caverns",
+    "provider": "Hollow Moon Games",
+    "category": "instant_win",
+    "releaseYear": 2022,
+    "description": "Uncover treasures hidden in the depths.",
+    "theme": "Cave",
+    "tags": [
+      "gems",
+      "treasure"
+    ],
+    "features": [
+      "instant win"
+    ],
+    "brandAvailability": [
+      "Bally Casino"
+    ],
+    "enrichedDescription": "Uncover treasures hidden in the depths.",
+    "enrichedTheme": "Cave",
+    "enrichedTags": [
+      "gems",
+      "treasure",
+      "instant win",
+      "mining",
+      "exploration"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "generated"
+    },
+    "embeddingText": "Crystal Caverns. instant_win. Cave. Uncover treasures hidden in the depths.. gems, treasure, instant win, mining, exploration. instant win"
+  },
+  {
+    "id": "game_0063",
+    "title": "Knight's Fortune",
+    "provider": "Crown & Anchor Studios",
+    "category": "table",
+    "releaseYear": 2023,
+    "theme": "Medieval",
+    "tags": [
+      "knights"
+    ],
+    "volatility": "high",
+    "features": [
+      "multiplier bets"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "Knight's Fortune is a high-volatility table game set in a medieval theme, featuring exciting gameplay with multiplier bets that enhance the player's chances of winning.",
+    "enrichedTheme": "Medieval",
+    "enrichedTags": [
+      "knights",
+      "table games",
+      "multiplier",
+      "high stakes"
+    ],
+    "enrichedVolatility": "high",
+    "enrichmentProvenance": {
+      "description": "generated",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Knight's Fortune. table. Medieval. Knight's Fortune is a high-volatility table game set in a medieval theme, featuring exciting gameplay with multiplier bets that enhance the player's chances of winning.. knights, table games, multiplier, high stakes. multiplier bets"
+  },
+  {
+    "id": "game_0064",
+    "title": "Dragon's Allure",
+    "provider": "Nightjar Interactive",
+    "category": "jackpot",
+    "releaseYear": 2021,
+    "description": "Chase the legendary dragon's treasure.",
+    "theme": "Fantasy",
+    "tags": [
+      "dragons"
+    ],
+    "volatility": "very_high",
+    "rtp": 92,
+    "minBet": 1,
+    "maxBet": 100,
+    "features": [
+      "progressive jackpot"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ],
+    "enrichedDescription": "Chase the legendary dragon's treasure.",
+    "enrichedTheme": "Fantasy",
+    "enrichedTags": [
+      "dragons",
+      "jackpot",
+      "treasure",
+      "fantasy",
+      "high_stakes"
+    ],
+    "enrichedVolatility": "very_high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Dragon's Allure. jackpot. Fantasy. Chase the legendary dragon's treasure.. dragons, jackpot, treasure, fantasy, high_stakes. progressive jackpot"
+  },
+  {
+    "id": "game_0065",
+    "title": "Lucky Loot",
+    "provider": "Silverleaf Studios",
+    "category": "video_poker",
+    "releaseYear": 2020,
+    "theme": "Luck",
+    "tags": [
+      "cards"
+    ],
+    "volatility": "low",
+    "features": [
+      "double or nothing"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ],
+    "enrichedDescription": "Lucky Loot is a video poker game that combines traditional poker mechanics with a luck-based theme, offering players a chance to double their winnings through special features. Players can engage in standard poker gameplay while aiming for high-value hands.",
+    "enrichedTheme": "Luck",
+    "enrichedTags": [
+      "cards",
+      "video poker",
+      "luck",
+      "gambling",
+      "double or nothing"
+    ],
+    "enrichedVolatility": "low",
+    "enrichmentProvenance": {
+      "description": "generated",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Lucky Loot. video_poker. Luck. Lucky Loot is a video poker game that combines traditional poker mechanics with a luck-based theme, offering players a chance to double their winnings through special features. Players can engage in standard poker gameplay while aiming for high-value hands.. cards, video poker, luck, gambling, double or nothing. double or nothing"
+  },
+  {
+    "id": "game_0066",
+    "title": "Treasure Tides",
+    "provider": "Bright Coin Labs",
+    "category": "slot",
+    "releaseYear": 2022,
+    "description": "Dive deep for sunken riches.",
+    "theme": "Ocean",
+    "tags": [
+      "pirates",
+      "underwater"
+    ],
+    "volatility": "medium",
+    "features": [
+      "bonus games"
+    ],
+    "brandAvailability": [
+      "Bally Casino"
+    ],
+    "enrichedDescription": "Dive deep for sunken riches.",
+    "enrichedTheme": "Ocean",
+    "enrichedTags": [
+      "pirates",
+      "underwater",
+      "treasure",
+      "adventure",
+      "exploration"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Treasure Tides. slot. Ocean. Dive deep for sunken riches.. pirates, underwater, treasure, adventure, exploration. bonus games"
+  },
+  {
+    "id": "game_0067",
+    "title": "High Roller Roulette",
+    "provider": "Redline Gaming",
+    "category": "live_dealer",
+    "releaseYear": 2023,
+    "theme": "Casino",
+    "tags": [
+      "roulette"
+    ],
+    "volatility": "medium",
+    "features": [
+      "live dealer"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "High Roller Roulette is a live dealer casino game that offers an immersive gaming experience, allowing players to engage in traditional roulette gameplay with real dealers in real-time. Designed for high-stakes players, this game emphasizes both excitement and strategy.",
+    "enrichedTheme": "Casino",
+    "enrichedTags": [
+      "roulette",
+      "live dealer",
+      "high stakes",
+      "table games",
+      "casino"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "generated",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "High Roller Roulette. live_dealer. Casino. High Roller Roulette is a live dealer casino game that offers an immersive gaming experience, allowing players to engage in traditional roulette gameplay with real dealers in real-time. Designed for high-stakes players, this game emphasizes both excitement and strategy.. roulette, live dealer, high stakes, table games, casino. live dealer"
+  },
+  {
+    "id": "game_0068",
+    "title": "Fruit Frenzy",
+    "provider": "Vantage Play",
+    "category": "slot",
+    "releaseYear": 2021,
+    "description": "Juicy fruit adventures await.",
+    "theme": "Fruits",
+    "tags": [
+      "classic",
+      "fruits"
+    ],
+    "volatility": "low",
+    "features": [
+      "free spins"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ],
+    "enrichedDescription": "Juicy fruit adventures await.",
+    "enrichedTheme": "Fruits",
+    "enrichedTags": [
+      "classic",
+      "fruits",
+      "slot",
+      "fruit",
+      "free spins",
+      "low volatility"
+    ],
+    "enrichedVolatility": "low",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Fruit Frenzy. slot. Fruits. Juicy fruit adventures await.. classic, fruits, slot, fruit, free spins, low volatility. free spins"
+  },
+  {
+    "id": "game_0069",
+    "title": "Fortune Crystals",
+    "provider": "Copper & Stone",
+    "category": "jackpot",
+    "releaseYear": 2023,
+    "description": "Crack the code to giant prizes.",
+    "theme": "Nature",
+    "tags": [
+      "gems",
+      "jackpot"
+    ],
+    "volatility": "very_high",
+    "features": [
+      "progressive jackpot"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ],
+    "enrichedDescription": "Crack the code to giant prizes.",
+    "enrichedTheme": "Nature",
+    "enrichedTags": [
+      "gems",
+      "jackpot",
+      "nature"
+    ],
+    "enrichedVolatility": "very_high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Fortune Crystals. jackpot. Nature. Crack the code to giant prizes.. gems, jackpot, nature. progressive jackpot"
+  },
+  {
+    "id": "game_0070",
+    "title": "Viking's Voyage",
+    "provider": "Hollow Moon Games",
+    "category": "instant_win",
+    "releaseYear": 2022,
+    "theme": "Vikings",
+    "tags": [
+      "adventure"
+    ],
+    "features": [
+      "instant win"
+    ],
+    "brandAvailability": [
+      "Bally Casino"
+    ],
+    "enrichedDescription": "Viking's Voyage is an instant win game that immerses players in a Viking-themed adventure. Players can quickly achieve winnings through engaging gameplay mechanics.",
+    "enrichedTheme": "Vikings",
+    "enrichedTags": [
+      "adventure",
+      "instant win",
+      "vikings"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "generated",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "generated"
+    },
+    "embeddingText": "Viking's Voyage. instant_win. Vikings. Viking's Voyage is an instant win game that immerses players in a Viking-themed adventure. Players can quickly achieve winnings through engaging gameplay mechanics.. adventure, instant win, vikings. instant win"
+  },
+  {
+    "id": "game_0071",
+    "title": "Treasure Tides",
+    "provider": "Silverleaf Studios",
+    "category": "slot",
+    "releaseYear": 2022,
+    "description": "Dive deep into oceanic riches.",
+    "theme": "Underwater",
+    "tags": [
+      "adventure"
+    ],
+    "volatility": "medium",
+    "minBet": 0.1,
+    "maxBet": 50,
+    "features": [
+      "free spins",
+      "wild symbols"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Vera&John"
+    ],
+    "enrichedDescription": "Dive deep into oceanic riches.",
+    "enrichedTheme": "Underwater",
+    "enrichedTags": [
+      "adventure",
+      "ocean",
+      "treasure",
+      "slots",
+      "exploration"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Treasure Tides. slot. Underwater. Dive deep into oceanic riches.. adventure, ocean, treasure, slots, exploration. free spins, wild symbols"
+  },
+  {
+    "id": "game_0072",
+    "title": "Mystic Mages",
+    "provider": "Redline Gaming",
+    "category": "video_poker",
+    "releaseYear": 2021,
+    "description": "Cast your cards and conjure wins.",
+    "theme": "Fantasy",
+    "tags": [
+      "cards",
+      "magic"
+    ],
+    "volatility": "low",
+    "minBet": 1,
+    "maxBet": 100,
+    "features": [
+      "bonus rounds"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "Cast your cards and conjure wins.",
+    "enrichedTheme": "Fantasy",
+    "enrichedTags": [
+      "cards",
+      "magic",
+      "poker",
+      "fantasy",
+      "winnings"
+    ],
+    "enrichedVolatility": "low",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Mystic Mages. video_poker. Fantasy. Cast your cards and conjure wins.. cards, magic, poker, fantasy, winnings. bonus rounds"
+  },
+  {
+    "id": "game_0073",
+    "title": "High Roller Rumble",
+    "provider": "Nightjar Interactive",
+    "category": "table",
+    "releaseYear": 2023,
+    "description": "Place your bets in a high-stakes showdown.",
+    "theme": "Casino",
+    "tags": [
+      "poker",
+      "strategy"
+    ],
+    "volatility": "very_high",
+    "features": [
+      "multiplayer"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ],
+    "enrichedDescription": "Place your bets in a high-stakes showdown.",
+    "enrichedTheme": "Casino",
+    "enrichedTags": [
+      "poker",
+      "strategy",
+      "multiplayer"
+    ],
+    "enrichedVolatility": "very_high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "High Roller Rumble. table. Casino. Place your bets in a high-stakes showdown.. poker, strategy, multiplayer. multiplayer"
+  },
+  {
+    "id": "game_0074",
+    "title": "Fortune's Wheel",
+    "provider": "Copper & Stone",
+    "category": "jackpot",
+    "releaseYear": 2020,
+    "description": "Spin to win massive jackpots!",
+    "theme": "Luck",
+    "tags": [
+      "spin",
+      "jackpot"
+    ],
+    "volatility": "high",
+    "features": [
+      "progressive jackpot"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ],
+    "enrichedDescription": "Spin to win massive jackpots!",
+    "enrichedTheme": "Luck",
+    "enrichedTags": [
+      "spin",
+      "jackpot",
+      "progressive",
+      "games"
+    ],
+    "enrichedVolatility": "high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Fortune's Wheel. jackpot. Luck. Spin to win massive jackpots!. spin, jackpot, progressive, games. progressive jackpot"
+  },
+  {
+    "id": "game_0075",
+    "title": "Desert Duel",
+    "provider": "Vantage Play",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Quick wins under the scorching sun.",
+    "theme": "Desert",
+    "tags": [
+      "instant",
+      "quick"
+    ],
+    "features": [],
+    "brandAvailability": [
+      "Bally Casino"
+    ],
+    "enrichedDescription": "Quick wins under the scorching sun.",
+    "enrichedTheme": "Desert",
+    "enrichedTags": [
+      "instant",
+      "quick",
+      "win",
+      "desert",
+      "play"
+    ],
+    "enrichedVolatility": "low",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "generated"
+    },
+    "embeddingText": "Desert Duel. instant_win. Desert. Quick wins under the scorching sun.. instant, quick, win, desert, play"
+  },
+  {
+    "id": "game_0076",
+    "title": "Enchanted Forest",
+    "provider": "Hollow Moon Games",
+    "category": "slot",
+    "releaseYear": 2022,
+    "description": "Explore a magical forest filled with surprises.",
+    "theme": "Nature",
+    "tags": [
+      "nature",
+      "fantasy"
+    ],
+    "volatility": "medium",
+    "minBet": 0.2,
+    "maxBet": 25,
+    "features": [
+      "wild symbols"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "Explore a magical forest filled with surprises.",
+    "enrichedTheme": "Nature",
+    "enrichedTags": [
+      "nature",
+      "fantasy",
+      "magical",
+      "slots"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Enchanted Forest. slot. Nature. Explore a magical forest filled with surprises.. nature, fantasy, magical, slots. wild symbols"
+  },
+  {
+    "id": "game_0077",
+    "title": "Guardian's Gambit",
+    "provider": "Crown & Anchor Studios",
+    "category": "live_dealer",
+    "releaseYear": 2021,
+    "description": "Battle against the dealer in this thrilling game.",
+    "theme": "Mythical",
+    "tags": [
+      "live",
+      "dealer"
+    ],
+    "features": [
+      "live interaction"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet",
+      "Vera&John"
+    ],
+    "enrichedDescription": "Battle against the dealer in this thrilling game.",
+    "enrichedTheme": "Mythical",
+    "enrichedTags": [
+      "live",
+      "dealer",
+      "strategy",
+      "mythical"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "generated"
+    },
+    "embeddingText": "Guardian's Gambit. live_dealer. Mythical. Battle against the dealer in this thrilling game.. live, dealer, strategy, mythical. live interaction"
+  },
+  {
+    "id": "game_0078",
+    "title": "Pirate's Plunder",
+    "provider": "Bright Coin Labs",
+    "category": "jackpot",
+    "releaseYear": 2022,
+    "description": "Set sail for treasure and jackpots!",
+    "theme": "Pirates",
+    "tags": [
+      "adventure"
+    ],
+    "volatility": "high",
+    "features": [
+      "treasure hunt"
+    ],
+    "brandAvailability": [
+      "Bally Casino"
+    ],
+    "enrichedDescription": "Set sail for treasure and jackpots!",
+    "enrichedTheme": "Pirates",
+    "enrichedTags": [
+      "adventure",
+      "jackpot",
+      "treasure",
+      "high_volatility"
+    ],
+    "enrichedVolatility": "high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Pirate's Plunder. jackpot. Pirates. Set sail for treasure and jackpots!. adventure, jackpot, treasure, high_volatility. treasure hunt"
+  },
+  {
+    "id": "game_0079",
+    "title": "Lucky Leprechaun",
+    "provider": "Silverleaf Studios",
+    "category": "instant_win",
+    "releaseYear": 2022,
+    "description": "Celebrate luck with this cheerful game.",
+    "theme": "Irish",
+    "tags": [
+      "luck"
+    ],
+    "features": [],
+    "brandAvailability": [
+      "Vera&John"
+    ],
+    "enrichedDescription": "Celebrate luck with this cheerful game.",
+    "enrichedTheme": "Irish",
+    "enrichedTags": [
+      "luck",
+      "instant win",
+      "treasure",
+      "whimsy",
+      "Irish folklore"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "generated"
+    },
+    "embeddingText": "Lucky Leprechaun. instant_win. Irish. Celebrate luck with this cheerful game.. luck, instant win, treasure, whimsy, Irish folklore"
+  },
+  {
+    "id": "game_0080",
+    "title": "Casino Royale Showdown",
+    "provider": "Redline Gaming",
+    "category": "table",
+    "releaseYear": 2021,
+    "description": "A classic table game with a twist.",
+    "theme": "Casino",
+    "tags": [
+      "table",
+      "strategy"
+    ],
+    "volatility": "medium",
+    "features": [
+      "high stakes"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "A classic table game with a twist.",
+    "enrichedTheme": "Casino",
+    "enrichedTags": [
+      "table",
+      "strategy",
+      "high stakes",
+      "card game",
+      "competition"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Casino Royale Showdown. table. Casino. A classic table game with a twist.. table, strategy, high stakes, card game, competition. high stakes"
+  },
+  {
+    "id": "game_0081",
+    "title": "Treasure Trail",
+    "provider": "Silverleaf Studios",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Chase after hidden riches.",
+    "theme": "adventure",
+    "tags": [
+      "treasure",
+      "adventure"
+    ],
+    "volatility": "medium",
+    "minBet": 0.5,
+    "maxBet": 50,
+    "features": [
+      "wilds",
+      "scatters",
+      "free spins"
+    ],
+    "brandAvailability": [
+      "Bally Casino",
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "Chase after hidden riches.",
+    "enrichedTheme": "adventure",
+    "enrichedTags": [
+      "treasure",
+      "adventure",
+      "slots",
+      "wilds",
+      "free spins"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Treasure Trail. slot. adventure. Chase after hidden riches.. treasure, adventure, slots, wilds, free spins. wilds, scatters, free spins"
+  },
+  {
+    "id": "game_0082",
+    "title": "Mystic Roulette",
+    "provider": "Redline Gaming",
+    "category": "table",
+    "releaseYear": 2022,
+    "description": "A twist on classic roulette.",
+    "theme": "mystical",
+    "tags": [
+      "roulette",
+      "mystical"
+    ],
+    "volatility": "high",
+    "features": [
+      "bonus bets"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ],
+    "enrichedDescription": "A twist on classic roulette.",
+    "enrichedTheme": "mystical",
+    "enrichedTags": [
+      "roulette",
+      "mystical",
+      "table games"
+    ],
+    "enrichedVolatility": "high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Mystic Roulette. table. mystical. A twist on classic roulette.. roulette, mystical, table games. bonus bets"
+  },
+  {
+    "id": "game_0083",
+    "title": "Dragon's Fortune",
+    "provider": "Nightjar Interactive",
+    "category": "jackpot",
+    "releaseYear": 2023,
+    "description": "Unlock the treasure guarded by dragons.",
+    "theme": "fantasy",
+    "tags": [
+      "dragons",
+      "jackpot"
+    ],
+    "volatility": "very_high",
+    "features": [
+      "progressive jackpot"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ],
+    "enrichedDescription": "Unlock the treasure guarded by dragons.",
+    "enrichedTheme": "fantasy",
+    "enrichedTags": [
+      "dragons",
+      "jackpot",
+      "fantasy",
+      "treasure"
+    ],
+    "enrichedVolatility": "very_high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Dragon's Fortune. jackpot. fantasy. Unlock the treasure guarded by dragons.. dragons, jackpot, fantasy, treasure. progressive jackpot"
+  },
+  {
+    "id": "game_0084",
+    "title": "Spin to Win",
+    "provider": "Copper & Stone",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Quick game with instant payouts.",
+    "theme": "simple",
+    "tags": [
+      "instant",
+      "payouts"
+    ],
+    "minBet": 1,
+    "maxBet": 20,
+    "features": [],
+    "brandAvailability": [
+      "Bally Casino"
+    ],
+    "enrichedDescription": "Quick game with instant payouts.",
+    "enrichedTheme": "simple",
+    "enrichedTags": [
+      "instant",
+      "payouts",
+      "quick",
+      "easy",
+      "gameplay"
+    ],
+    "enrichedVolatility": "low",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "generated"
+    },
+    "embeddingText": "Spin to Win. instant_win. simple. Quick game with instant payouts.. instant, payouts, quick, easy, gameplay"
+  },
+  {
+    "id": "game_0085",
+    "title": "Poker Masters",
+    "provider": "Vantage Play",
+    "category": "video_poker",
+    "releaseYear": 2022,
+    "description": "Challenge your skills in this poker mix.",
+    "theme": "poker",
+    "tags": [
+      "poker",
+      "strategy"
+    ],
+    "volatility": "medium",
+    "features": [
+      "multihand play"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet"
+    ],
+    "enrichedDescription": "Challenge your skills in this poker mix.",
+    "enrichedTheme": "poker",
+    "enrichedTags": [
+      "poker",
+      "strategy",
+      "multihand",
+      "cards",
+      "gambling"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Poker Masters. video_poker. poker. Challenge your skills in this poker mix.. poker, strategy, multihand, cards, gambling. multihand play"
+  },
+  {
+    "id": "game_0086",
+    "title": "Gems of the Orient",
+    "provider": "Hollow Moon Games",
+    "category": "slot",
+    "releaseYear": 2023,
+    "description": "Discover jewels in a vibrant setting.",
+    "theme": "oriental",
+    "tags": [
+      "gems",
+      "oriental"
+    ],
+    "volatility": "low",
+    "minBet": 0.2,
+    "maxBet": 30,
+    "features": [
+      "bonus rounds"
+    ],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "Discover jewels in a vibrant setting.",
+    "enrichedTheme": "oriental",
+    "enrichedTags": [
+      "gems",
+      "oriental",
+      "slots",
+      "bonus rounds"
+    ],
+    "enrichedVolatility": "low",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Gems of the Orient. slot. oriental. Discover jewels in a vibrant setting.. gems, oriental, slots, bonus rounds. bonus rounds"
+  },
+  {
+    "id": "game_0087",
+    "title": "Fortune's Wheel",
+    "provider": "Crown & Anchor Studios",
+    "category": "live_dealer",
+    "releaseYear": 2023,
+    "description": "Spin the wheel for live wins.",
+    "theme": "festive",
+    "tags": [
+      "wheel",
+      "live"
+    ],
+    "features": [
+      "live host"
+    ],
+    "brandAvailability": [
+      "Vera&John"
+    ],
+    "enrichedDescription": "Spin the wheel for live wins.",
+    "enrichedTheme": "festive",
+    "enrichedTags": [
+      "wheel",
+      "live",
+      "game_show",
+      "prizes"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "generated"
+    },
+    "embeddingText": "Fortune's Wheel. live_dealer. festive. Spin the wheel for live wins.. wheel, live, game_show, prizes. live host"
+  },
+  {
+    "id": "game_0088",
+    "title": "Casino Quest",
+    "provider": "Bright Coin Labs",
+    "category": "table",
+    "releaseYear": 2022,
+    "description": "A strategic table game with twists.",
+    "theme": "strategy",
+    "tags": [
+      "casino",
+      "table"
+    ],
+    "volatility": "medium",
+    "features": [
+      "side bets"
+    ],
+    "brandAvailability": [
+      "Bally Casino"
+    ],
+    "enrichedDescription": "A strategic table game with twists.",
+    "enrichedTheme": "strategy",
+    "enrichedTags": [
+      "casino",
+      "table",
+      "strategic",
+      "side bets"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Casino Quest. table. strategy. A strategic table game with twists.. casino, table, strategic, side bets. side bets"
+  },
+  {
+    "id": "game_0089",
+    "title": "Wild West Showdown",
+    "provider": "Silverleaf Studios",
+    "category": "jackpot",
+    "releaseYear": 2023,
+    "description": "Win big in the old west.",
+    "theme": "western",
+    "tags": [
+      "wild west",
+      "jackpot"
+    ],
+    "volatility": "high",
+    "features": [
+      "bonus features"
+    ],
+    "brandAvailability": [
+      "Bally Sports Bet",
+      "Vera&John"
+    ],
+    "enrichedDescription": "Win big in the old west.",
+    "enrichedTheme": "western",
+    "enrichedTags": [
+      "wild west",
+      "jackpot",
+      "slots",
+      "bonus features",
+      "treasure"
+    ],
+    "enrichedVolatility": "high",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "source"
+    },
+    "embeddingText": "Wild West Showdown. jackpot. western. Win big in the old west.. wild west, jackpot, slots, bonus features, treasure. bonus features"
+  },
+  {
+    "id": "game_0090",
+    "title": "Lucky Leprechaun",
+    "provider": "Copper & Stone",
+    "category": "instant_win",
+    "releaseYear": 2023,
+    "description": "Find your fortune with the leprechaun.",
+    "theme": "irish",
+    "tags": [
+      "luck",
+      "instant"
+    ],
+    "minBet": 0.1,
+    "maxBet": 10,
+    "features": [],
+    "brandAvailability": [
+      "Monopoly Casino"
+    ],
+    "enrichedDescription": "Find your fortune with the leprechaun.",
+    "enrichedTheme": "irish",
+    "enrichedTags": [
+      "luck",
+      "instant",
+      "treasure",
+      "adventure",
+      "whimsy"
+    ],
+    "enrichedVolatility": "low",
+    "enrichmentProvenance": {
+      "description": "source",
+      "theme": "source",
+      "tags": "merged",
+      "volatility": "generated"
+    },
+    "embeddingText": "Lucky Leprechaun. instant_win. irish. Find your fortune with the leprechaun.. luck, instant, treasure, adventure, whimsy"
+  },
+  {
+    "id": "game_0091",
+    "title": "Dragon's Fortune",
+    "provider": "Silverleaf Studios",
+    "category": "slot",
+    "enrichedDescription": "Dragon's Fortune is a slot game that immerses players in an adventure featuring mystical dragons and ancient treasures. The game offers various bonus features and a captivating gaming experience.",
+    "enrichedTheme": "fantasy",
+    "enrichedTags": [
+      "dragons",
+      "fantasy",
+      "slots",
+      "adventure",
+      "bonus features"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "generated",
+      "theme": "generated",
+      "tags": "generated",
+      "volatility": "generated"
+    },
+    "embeddingText": "Dragon's Fortune. slot. fantasy. Dragon's Fortune is a slot game that immerses players in an adventure featuring mystical dragons and ancient treasures. The game offers various bonus features and a captivating gaming experience.. dragons, fantasy, slots, adventure, bonus features"
+  },
+  {
+    "id": "game_0092",
+    "title": "Mystic Roulette",
+    "provider": "Redline Gaming",
+    "category": "live_dealer",
+    "enrichedDescription": "Mystic Roulette is an interactive live dealer game that combines traditional roulette with an immersive magical theme, allowing players to experience real-time gameplay with a professional dealer. Players can place bets on a virtual table while engaging with the game through high-quality streaming.",
+    "enrichedTheme": "magical",
+    "enrichedTags": [
+      "live dealer",
+      "roulette",
+      "table games",
+      "casino",
+      "real time"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "generated",
+      "theme": "generated",
+      "tags": "generated",
+      "volatility": "generated"
+    },
+    "embeddingText": "Mystic Roulette. live_dealer. magical. Mystic Roulette is an interactive live dealer game that combines traditional roulette with an immersive magical theme, allowing players to experience real-time gameplay with a professional dealer. Players can place bets on a virtual table while engaging with the game through high-quality streaming.. live dealer, roulette, table games, casino, real time"
+  },
+  {
+    "id": "game_0093",
+    "title": "Pharaoh's Quest",
+    "provider": "Nightjar Interactive",
+    "category": "jackpot",
+    "enrichedDescription": "Pharaoh's Quest is a jackpot slot game that takes players on an adventure through ancient Egypt. Players seek treasures and bonus features while enjoying captivating visuals inspired by Egyptian mythology.",
+    "enrichedTheme": "Egyptian mythology",
+    "enrichedTags": [
+      "jackpot",
+      "slot",
+      "adventure",
+      "ancient",
+      "egypt"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "generated",
+      "theme": "generated",
+      "tags": "generated",
+      "volatility": "generated"
+    },
+    "embeddingText": "Pharaoh's Quest. jackpot. Egyptian mythology. Pharaoh's Quest is a jackpot slot game that takes players on an adventure through ancient Egypt. Players seek treasures and bonus features while enjoying captivating visuals inspired by Egyptian mythology.. jackpot, slot, adventure, ancient, egypt"
+  },
+  {
+    "id": "game_0094",
+    "title": "Lucky Blackjack",
+    "provider": "Copper & Stone",
+    "category": "table",
+    "enrichedDescription": "Lucky Blackjack is a classic card game that combines strategy and chance, offering players the opportunity to beat the dealer by getting as close to 21 as possible without going over. The game features standard blackjack rules and provides a thrilling gaming experience.",
+    "enrichedTheme": "casino",
+    "enrichedTags": [
+      "blackjack",
+      "table games",
+      "strategy",
+      "cards",
+      "copper & stone"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "generated",
+      "theme": "generated",
+      "tags": "generated",
+      "volatility": "generated"
+    },
+    "embeddingText": "Lucky Blackjack. table. casino. Lucky Blackjack is a classic card game that combines strategy and chance, offering players the opportunity to beat the dealer by getting as close to 21 as possible without going over. The game features standard blackjack rules and provides a thrilling gaming experience.. blackjack, table games, strategy, cards, copper & stone"
+  },
+  {
+    "id": "game_0095",
+    "title": "Space Invaders Poker",
+    "provider": "Vantage Play",
+    "category": "video_poker",
+    "enrichedDescription": "Space Invaders Poker combines the classic elements of video poker with the iconic gameplay of the Space Invaders arcade game. Players aim to create winning poker hands while engaging with a retro sci-fi theme that enhances the gaming experience.",
+    "enrichedTheme": "sci-fi",
+    "enrichedTags": [
+      "video poker",
+      "space invaders",
+      "arcade",
+      "vantage play",
+      "retro"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "generated",
+      "theme": "generated",
+      "tags": "generated",
+      "volatility": "generated"
+    },
+    "embeddingText": "Space Invaders Poker. video_poker. sci-fi. Space Invaders Poker combines the classic elements of video poker with the iconic gameplay of the Space Invaders arcade game. Players aim to create winning poker hands while engaging with a retro sci-fi theme that enhances the gaming experience.. video poker, space invaders, arcade, vantage play, retro"
+  },
+  {
+    "id": "game_0096",
+    "title": "Treasure Island",
+    "provider": "Hollow Moon Games",
+    "category": "instant_win",
+    "enrichedDescription": "Treasure Island is an instant win game that invites players to uncover hidden treasures through engaging gameplay and interactive elements. With a focus on quick rewards, it offers an exciting experience for those seeking immediate gratification.",
+    "enrichedTheme": "pirate adventure",
+    "enrichedTags": [
+      "instant win",
+      "treasure",
+      "pirate",
+      "adventure",
+      "quick play"
+    ],
+    "enrichedVolatility": "low",
+    "enrichmentProvenance": {
+      "description": "generated",
+      "theme": "generated",
+      "tags": "generated",
+      "volatility": "generated"
+    },
+    "embeddingText": "Treasure Island. instant_win. pirate adventure. Treasure Island is an instant win game that invites players to uncover hidden treasures through engaging gameplay and interactive elements. With a focus on quick rewards, it offers an exciting experience for those seeking immediate gratification.. instant win, treasure, pirate, adventure, quick play"
+  },
+  {
+    "id": "game_0097",
+    "title": "Gems of the Nile",
+    "provider": "Crown & Anchor Studios",
+    "category": "slot",
+    "enrichedDescription": "Gems of the Nile is a video slot game that invites players to explore the treasures of ancient Egypt. With vibrant graphics and engaging gameplay, players can uncover hidden gems while navigating through themed symbols and features.",
+    "enrichedTheme": "egyptian mythology",
+    "enrichedTags": [
+      "slots",
+      "gems",
+      "egypt",
+      "adventure",
+      "treasure"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "generated",
+      "theme": "generated",
+      "tags": "generated",
+      "volatility": "generated"
+    },
+    "embeddingText": "Gems of the Nile. slot. egyptian mythology. Gems of the Nile is a video slot game that invites players to explore the treasures of ancient Egypt. With vibrant graphics and engaging gameplay, players can uncover hidden gems while navigating through themed symbols and features.. slots, gems, egypt, adventure, treasure"
+  },
+  {
+    "id": "game_0098",
+    "title": "High Stakes Baccarat",
+    "provider": "Bright Coin Labs",
+    "category": "live_dealer",
+    "enrichedDescription": "High Stakes Baccarat is an elegant live dealer card game where players aim to predict whether the player or banker hand will win. With its immersive experience, players can enjoy the thrill of high-stakes gameplay.",
+    "enrichedTheme": "casino classic",
+    "enrichedTags": [
+      "baccarat",
+      "live dealer",
+      "card game",
+      "high stakes",
+      "gambling"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "generated",
+      "theme": "generated",
+      "tags": "generated",
+      "volatility": "generated"
+    },
+    "embeddingText": "High Stakes Baccarat. live_dealer. casino classic. High Stakes Baccarat is an elegant live dealer card game where players aim to predict whether the player or banker hand will win. With its immersive experience, players can enjoy the thrill of high-stakes gameplay.. baccarat, live dealer, card game, high stakes, gambling"
+  },
+  {
+    "id": "game_0099",
+    "title": "Pirate's Plunder",
+    "provider": "Silverleaf Studios",
+    "category": "jackpot",
+    "enrichedDescription": "Pirate's Plunder is a jackpot slot game that takes players on an adventure across the high seas in search of hidden treasures. Players can expect engaging gameplay with a variety of symbols related to piracy, including ships, treasure chests, and maps.",
+    "enrichedTheme": "pirate adventure",
+    "enrichedTags": [
+      "jackpot",
+      "slots",
+      "adventure",
+      "treasure",
+      "pirate"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "generated",
+      "theme": "generated",
+      "tags": "generated",
+      "volatility": "generated"
+    },
+    "embeddingText": "Pirate's Plunder. jackpot. pirate adventure. Pirate's Plunder is a jackpot slot game that takes players on an adventure across the high seas in search of hidden treasures. Players can expect engaging gameplay with a variety of symbols related to piracy, including ships, treasure chests, and maps.. jackpot, slots, adventure, treasure, pirate"
+  },
+  {
+    "id": "game_0100",
+    "title": "Casino Royale Poker",
+    "provider": "Redline Gaming",
+    "category": "video_poker",
+    "enrichedDescription": "Casino Royale Poker is a video poker game that combines elements of traditional poker with the exciting atmosphere of a casino setting. Players aim to achieve the best poker hand to win payouts.",
+    "enrichedTheme": "casino",
+    "enrichedTags": [
+      "video poker",
+      "redline gaming",
+      "casino",
+      "gambling"
+    ],
+    "enrichedVolatility": "medium",
+    "enrichmentProvenance": {
+      "description": "generated",
+      "theme": "generated",
+      "tags": "generated",
+      "volatility": "generated"
+    },
+    "embeddingText": "Casino Royale Poker. video_poker. casino. Casino Royale Poker is a video poker game that combines elements of traditional poker with the exciting atmosphere of a casino setting. Players aim to achieve the best poker hand to win payouts.. video poker, redline gaming, casino, gambling"
+  }
+]

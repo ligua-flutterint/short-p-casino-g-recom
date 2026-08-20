@@ -3,8 +3,7 @@
 A locally runnable "Because you played X, you might like..." service:
 fictional catalogue generation, offline LLM enrichment of thin metadata,
 embedding-based semantic matching, and a small TypeScript API in front of
-it. See `ADR.md` for the production architecture and reasoning, and
-`CLAUDE.md` for the Part B reusable artifact writeup.
+it. See `ADR.md` for the production architecture and reasoning.
 
 ## Quick start
 

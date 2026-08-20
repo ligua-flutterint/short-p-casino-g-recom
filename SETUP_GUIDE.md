@@ -1,4 +1,4 @@
-# Setup Guide — Bally's Game Recommender
+# Setup Guide
 
 Tested end-to-end on Windows (Command Prompt) with a portable, no-install
 Node.js and an OpenAI API key. If you're on a machine that allows a

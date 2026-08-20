@@ -1,4 +1,4 @@
-# Code Walkthrough — Bally's Game Recommender
+# Code Walkthrough 
 
 This covers every file in the project, in the order it actually executes:
 schema → catalogue generation → enrichment → matching → the online

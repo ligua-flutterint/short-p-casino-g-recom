@@ -1,4 +1,4 @@
-# ADR: Casino Game Recommender - Production Path
+# ADR: Casino Game Recommender 
 
 ## Status
 Proposed. This describes the target production shape; the local prototype
